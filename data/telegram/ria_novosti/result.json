@@ -1,0 +1,4804 @@
+{
+ "name": "РИА Новости",
+ "type": "public_channel",
+ "id": 1101170442,
+ "messages": [
+  {
+   "id": 349469,
+   "type": "message",
+   "date": "2026-11-10T00:03:25",
+   "date_unixtime": "1794258205",
+   "edited": "2026-11-10T00:09:49",
+   "edited_unixtime": "1794258589",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "2026_09_11_mvd_yuhs2t1p.0zr.mp4",
+   "file_size": 18909667,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 11938,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 155,
+   "width": 640,
+   "height": 360,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Владимир Путин"
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "поздравил",
+     "href": "https://ria.ru/20261110/putin-2130437627.html?in=l"
+    },
+    {
+     "type": "bold",
+     "text": " сотрудников МВД с профессиональным праздником."
+    },
+    "\n\n",
+    {
+     "type": "blockquote",
+     "text": "«Уважаемые товарищи! Поздравляю ветеранов, личный состав и гражданский персонал МВД России с Днем сотрудника органов внутренних дел России. Этот праздник ежегодно и широко отмечается по всей стране, подчеркивает особое уважение общества к тем, кто честно выполняет свой долг, встает на пути преступников, мужественно и решительно защищает жизнь и права людей, отстаивает безопасность и суверенитет страны, преданно служит своему народу», — сказал глава государства.",
+     "collapsed": false
+    },
+    "\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Владимир Путин"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "поздравил",
+     "href": "https://ria.ru/20261110/putin-2130437627.html?in=l"
+    },
+    {
+     "type": "bold",
+     "text": " сотрудников МВД с профессиональным праздником."
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "«Уважаемые товарищи! Поздравляю ветеранов, личный состав и гражданский персонал МВД России с Днем сотрудника органов внутренних дел России. Этот праздник ежегодно и широко отмечается по всей стране, подчеркивает особое уважение общества к тем, кто честно выполняет свой долг, встает на пути преступников, мужественно и решительно защищает жизнь и права людей, отстаивает безопасность и суверенитет страны, преданно служит своему народу», — сказал глава государства.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 866,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 271,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349470,
+   "type": "message",
+   "date": "2026-11-10T00:27:20",
+   "date_unixtime": "1794259640",
+   "edited": "2026-11-10T00:27:38",
+   "edited_unixtime": "1794259658",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 89874,
+   "width": 1280,
+   "height": 853,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Договоренность России и США по дизельному топливу уже реализуется, что сразу привело к снижению цен,"
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/dizel-2130438098.html"
+    },
+    {
+     "type": "bold",
+     "text": " Лавров."
+    },
+    "\n\nЧто еще сказал министр иностранных дел:\n\n🔹 Запад заменяет универсальные правила мировой торговли «блоковой логикой»\n\n🔹Причиной организованной Западом войны против России руками киевского режима стало превращение экономики в арену противостояния с торговыми войнами для подавления геополитических конкурентов\n\n🔹Призывы Трампа к Украине перестать провоцировать энергокризис игнорируются\n\n🔹Колониальная парадигма Запада никуда не исчезла\n\n🔹Россия не понесла значимых потерь из-за санкций и переориентировала экспорт\n\n🔹Перевозки по Северному морскому пути вышли на исторический максимум \n\n🔹Поставки нефти и минерального сырья из России в страны АСЕАН выросли на 40%\n\n🔹В мире 600 миллионов человек голодают из-за санкций, а не нехватки ресурсов.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Договоренность России и США по дизельному топливу уже реализуется, что сразу привело к снижению цен,"
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/dizel-2130438098.html"
+    },
+    {
+     "type": "bold",
+     "text": " Лавров."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nЧто еще сказал министр иностранных дел:\n\n🔹 Запад заменяет универсальные правила мировой торговли «блоковой логикой»\n\n🔹Причиной организованной Западом войны против России руками киевского режима стало превращение экономики в арену противостояния с торговыми войнами для подавления геополитических конкурентов\n\n🔹Призывы Трампа к Украине перестать провоцировать энергокризис игнорируются\n\n🔹Колониальная парадигма Запада никуда не исчезла\n\n🔹Россия не понесла значимых потерь из-за санкций и переориентировала экспорт\n\n🔹Перевозки по Северному морскому пути вышли на исторический максимум \n\n🔹Поставки нефти и минерального сырья из России в страны АСЕАН выросли на 40%\n\n🔹В мире 600 миллионов человек голодают из-за санкций, а не нехватки ресурсов.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 579,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 292,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349471,
+   "type": "message",
+   "date": "2026-11-10T00:57:40",
+   "date_unixtime": "1794261460",
+   "edited": "2026-11-10T01:03:27",
+   "edited_unixtime": "1794261807",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Следствие изучает данные сотовых операторов в поисках свидетелей, которые могли находиться в день пропажи Усольцевых в том же районе, ",
+    {
+     "type": "text_link",
+     "text": "рассказали",
+     "href": "https://ria.ru/20261110/usoltsevy-2130442475.html"
+    },
+    " РИА Новости в СК.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Следствие изучает данные сотовых операторов в поисках свидетелей, которые могли находиться в день пропажи Усольцевых в том же районе, "
+    },
+    {
+     "type": "text_link",
+     "text": "рассказали",
+     "href": "https://ria.ru/20261110/usoltsevy-2130442475.html"
+    },
+    {
+     "type": "plain",
+     "text": " РИА Новости в СК.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 457,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 46,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349472,
+   "type": "message",
+   "date": "2026-11-10T03:32:22",
+   "date_unixtime": "1794270742",
+   "edited": "2026-11-10T03:32:51",
+   "edited_unixtime": "1794270771",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 104630,
+   "width": 1280,
+   "height": 846,
+   "text": [
+    {
+     "type": "bold",
+     "text": "\"Хрум-хрум-хрум\""
+    },
+    "\n\nИменно так звучат легкие вейперов, рассказал пульмонолог.\n\n",
+    {
+     "type": "blockquote",
+     "text": "Если такие звуки громкие, звучные и грубые, их традиционно называют хрипами по типу хруста снега или треска целлофана. \n\nДоктор слышит, как будто кто-то ходит по свежему снегу в мороз: хрум-хрум-хрум-хрум\".",
+     "collapsed": false
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "\"Хрум-хрум-хрум\""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nИменно так звучат легкие вейперов, рассказал пульмонолог.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "Если такие звуки громкие, звучные и грубые, их традиционно называют хрипами по типу хруста снега или треска целлофана. \n\nДоктор слышит, как будто кто-то ходит по свежему снегу в мороз: хрум-хрум-хрум-хрум\".",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 484,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 171,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349473,
+   "type": "message",
+   "date": "2026-11-10T05:01:11",
+   "date_unixtime": "1794276071",
+   "edited": "2026-11-10T05:01:53",
+   "edited_unixtime": "1794276113",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "В Севастополе отражают атаку ВСУ."
+    },
+    "\n\nВоенные уничтожают вражеские беспилотники из различных средств поражения, в том числе из стрелкового оружия, ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/ataka-2130450337.html"
+    },
+    " губернатор Михаил Развожаев.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "В Севастополе отражают атаку ВСУ."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nВоенные уничтожают вражеские беспилотники из различных средств поражения, в том числе из стрелкового оружия, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/ataka-2130450337.html"
+    },
+    {
+     "type": "plain",
+     "text": " губернатор Михаил Развожаев.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 673,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 66,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349474,
+   "type": "message",
+   "date": "2026-11-10T05:29:08",
+   "date_unixtime": "1794277748",
+   "edited": "2026-11-10T05:35:09",
+   "edited_unixtime": "1794278109",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349473,
+   "text": [
+    "ПВО сбила восемь украинских беспилотников над Севастополем, ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/bpla-2130452420.html?in=l"
+    },
+    " губернатор города Михаил Развожаев. Пострадавших нет.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ПВО сбила восемь украинских беспилотников над Севастополем, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/bpla-2130452420.html?in=l"
+    },
+    {
+     "type": "plain",
+     "text": " губернатор города Михаил Развожаев. Пострадавших нет.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 723,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 62,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349475,
+   "type": "message",
+   "date": "2026-11-10T06:59:31",
+   "date_unixtime": "1794283171",
+   "edited": "2026-11-10T07:18:31",
+   "edited_unixtime": "1794284311",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 200559,
+   "width": 973,
+   "height": 1280,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Голодный медведь в Приамурье выслеживает кабанов вместо спячки."
+    },
+    "\n\nЗверь из-за неурожая грибов и орехов не залег в зимнюю спячку в Ташинском заказнике Амурской области и, судя по следам на снегу, отправился на охоту, ",
+    {
+     "type": "text_link",
+     "text": "сообщает",
+     "href": "https://ria.ru/20261110/medved-2130455887.html"
+    },
+    " региональная дирекция по охране и использованию животного мира.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Голодный медведь в Приамурье выслеживает кабанов вместо спячки."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nЗверь из-за неурожая грибов и орехов не залег в зимнюю спячку в Ташинском заказнике Амурской области и, судя по следам на снегу, отправился на охоту, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщает",
+     "href": "https://ria.ru/20261110/medved-2130455887.html"
+    },
+    {
+     "type": "plain",
+     "text": " региональная дирекция по охране и использованию животного мира.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 361,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 239,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349476,
+   "type": "message",
+   "date": "2026-11-10T06:59:31",
+   "date_unixtime": "1794283171",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 96120,
+   "width": 811,
+   "height": 1064,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 349477,
+   "type": "message",
+   "date": "2026-11-10T07:25:08",
+   "date_unixtime": "1794284708",
+   "edited": "2026-11-10T07:25:24",
+   "edited_unixtime": "1794284724",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Бойцы группировки «Центр» уничтожили пехоту ВСУ на Днепропетровском направлении."
+    },
+    "\n\nУкраинские боевики укрылись в полуразрушенном здании, где собирались для наступления, и были выявлены беспилотными системами ВС России, ",
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/spetsoperatsiya-2130450768.html"
+    },
+    " в Минобороны.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Бойцы группировки «Центр» уничтожили пехоту ВСУ на Днепропетровском направлении."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nУкраинские боевики укрылись в полуразрушенном здании, где собирались для наступления, и были выявлены беспилотными системами ВС России, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/spetsoperatsiya-2130450768.html"
+    },
+    {
+     "type": "plain",
+     "text": " в Минобороны.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 991,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 87,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349478,
+   "type": "message",
+   "date": "2026-11-10T08:21:01",
+   "date_unixtime": "1794288061",
+   "edited": "2026-11-10T08:27:29",
+   "edited_unixtime": "1794288449",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Переговоры по украинскому урегулированию "
+    },
+    {
+     "type": "text_link",
+     "text": "начнутся",
+     "href": "https://ria.ru/20261110/peregovory-2130459461.html"
+    },
+    {
+     "type": "bold",
+     "text": " в Абу-Даби в 11:50 по местному времени (10:50 мск)."
+    },
+    "\n\nРанее источник РИА Новости сообщил, что они пройдут в закрытом режиме.\n\n ",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Переговоры по украинскому урегулированию "
+    },
+    {
+     "type": "text_link",
+     "text": "начнутся",
+     "href": "https://ria.ru/20261110/peregovory-2130459461.html"
+    },
+    {
+     "type": "bold",
+     "text": " в Абу-Даби в 11:50 по местному времени (10:50 мск)."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nРанее источник РИА Новости сообщил, что они пройдут в закрытом режиме.\n\n "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 573,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 63,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349479,
+   "type": "message",
+   "date": "2026-11-10T08:34:39",
+   "date_unixtime": "1794288879",
+   "edited": "2026-11-10T08:40:13",
+   "edited_unixtime": "1794289213",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Российские войска ударили по двум электроподстанциям в Киевской области, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/svo-2130460292.html"
+    },
+    {
+     "type": "bold",
+     "text": " в Минобороны."
+    },
+    "\n\nКроме того, поражены две электроподстанции в Днепропетровской и Полтавской областях, а также цели в Черном море: сухогруз с оружием и танкер, который доставлял топливо для ВСУ.\n\n ",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Российские войска ударили по двум электроподстанциям в Киевской области, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/svo-2130460292.html"
+    },
+    {
+     "type": "bold",
+     "text": " в Минобороны."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nКроме того, поражены две электроподстанции в Днепропетровской и Полтавской областях, а также цели в Черном море: сухогруз с оружием и танкер, который доставлял топливо для ВСУ.\n\n "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 992,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 119,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349480,
+   "type": "message",
+   "date": "2026-11-10T08:41:01",
+   "date_unixtime": "1794289261",
+   "edited": "2026-11-10T08:44:41",
+   "edited_unixtime": "1794289481",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 86187,
+   "width": 1024,
+   "height": 683,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Россиянина заманили в скам-центр в Мьянме обещанием работы в строительстве."
+    },
+    "\n\nМужчина приехал в Таиланд на отдых и познакомился с местными жителями, которые предложили ему денег за осмотр строительного проекта. \n\nПо дороге новые знакомые предложили заехать в другой город, чтобы встретиться с друзьями:\n\n",
+    {
+     "type": "blockquote",
+     "text": "\"Начались сомнения после того, как переплыли реку, и так я оказался в Мьянме\", - рассказал собеседник РИА Новости. ",
+     "collapsed": false
+    },
+    "\n\nУ мужчины отобрали паспорт, телефон и ноутбук, его удалось освободить с помощью российских дипломатов.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Россиянина заманили в скам-центр в Мьянме обещанием работы в строительстве."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМужчина приехал в Таиланд на отдых и познакомился с местными жителями, которые предложили ему денег за осмотр строительного проекта. \n\nПо дороге новые знакомые предложили заехать в другой город, чтобы встретиться с друзьями:\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "\"Начались сомнения после того, как переплыли реку, и так я оказался в Мьянме\", - рассказал собеседник РИА Новости. ",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nУ мужчины отобрали паспорт, телефон и ноутбук, его удалось освободить с помощью российских дипломатов.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 889,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 51,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349481,
+   "type": "message",
+   "date": "2026-11-10T09:06:01",
+   "date_unixtime": "1794290761",
+   "edited": "2026-11-10T09:19:15",
+   "edited_unixtime": "1794291555",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Вашингтон и Пекин пока не могут договориться о регламенте трехсторонней встречи Путина, Си Цзиньпина и Трампа в Шэньчжэне."
+    },
+    "\n\nПо данным Wall Street Journal, китайская сторона настаивает на жестко срежиссированном формате саммита, где лидеры зачитают заранее подготовленные заявления без возможности для дискуссий. \n\nАдминистрация Трампа, напротив, выступает за живой обмен мнениями вместо чтения заготовленных речей, ",
+    {
+     "type": "text_link",
+     "text": "пишет ",
+     "href": "https://ria.ru/20261110/reglament-2130463589.html"
+    },
+    "издание.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Вашингтон и Пекин пока не могут договориться о регламенте трехсторонней встречи Путина, Си Цзиньпина и Трампа в Шэньчжэне."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПо данным Wall Street Journal, китайская сторона настаивает на жестко срежиссированном формате саммита, где лидеры зачитают заранее подготовленные заявления без возможности для дискуссий. \n\nАдминистрация Трампа, напротив, выступает за живой обмен мнениями вместо чтения заготовленных речей, "
+    },
+    {
+     "type": "text_link",
+     "text": "пишет ",
+     "href": "https://ria.ru/20261110/reglament-2130463589.html"
+    },
+    {
+     "type": "plain",
+     "text": "издание.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 548,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 53,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349482,
+   "type": "message",
+   "date": "2026-11-10T09:28:45",
+   "date_unixtime": "1794292125",
+   "edited": "2026-11-10T09:36:18",
+   "edited_unixtime": "1794292578",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Украинское урегулирование будет лишь одним из пунктов масштабной дискуссии на трехсторонних переговорах в Абу-Даби."
+    },
+    "\n\nУчастники обсудят ключевые аспекты создания новой системы континентальной безопасности,",
+    {
+     "type": "text_link",
+     "text": " сообщил",
+     "href": "https://ria.ru/20261110/peregovory-2130466884.html?in=l"
+    },
+    " источник РИА Новости.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Украинское урегулирование будет лишь одним из пунктов масштабной дискуссии на трехсторонних переговорах в Абу-Даби."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nУчастники обсудят ключевые аспекты создания новой системы континентальной безопасности,"
+    },
+    {
+     "type": "text_link",
+     "text": " сообщил",
+     "href": "https://ria.ru/20261110/peregovory-2130466884.html?in=l"
+    },
+    {
+     "type": "plain",
+     "text": " источник РИА Новости.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 557,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 83,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349483,
+   "type": "message",
+   "date": "2026-11-10T09:47:01",
+   "date_unixtime": "1794293221",
+   "edited": "2026-11-10T10:21:30",
+   "edited_unixtime": "1794295290",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "875854674567.mp4",
+   "file_size": 23226453,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8135,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 100,
+   "width": 854,
+   "height": 480,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Пожилого диверсанта "
+    },
+    {
+     "type": "text_link",
+     "text": "поймала",
+     "href": "https://ria.ru/20261110/fsb-2130470439.html"
+    },
+    {
+     "type": "bold",
+     "text": " ФСБ в Краснодарском крае."
+    },
+    "\n\nГражданин России 1957 года рождения имел ВНЖ на Украине, в Киеве он связался с сотрудниками украинской разведки.\n\nЕго отправили на Кубань собирать данные о береговой линии Черного моря, а потом поставили задачу взорвать российского военного. Террориста вовремя задержали сотрудники ФСБ, возбуждено уголовное дело о госизмене.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Пожилого диверсанта "
+    },
+    {
+     "type": "text_link",
+     "text": "поймала",
+     "href": "https://ria.ru/20261110/fsb-2130470439.html"
+    },
+    {
+     "type": "bold",
+     "text": " ФСБ в Краснодарском крае."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nГражданин России 1957 года рождения имел ВНЖ на Украине, в Киеве он связался с сотрудниками украинской разведки.\n\nЕго отправили на Кубань собирать данные о береговой линии Черного моря, а потом поставили задачу взорвать российского военного. Террориста вовремя задержали сотрудники ФСБ, возбуждено уголовное дело о госизмене.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1207,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 70,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349484,
+   "type": "message",
+   "date": "2026-11-10T10:21:01",
+   "date_unixtime": "1794295261",
+   "edited": "2026-11-10T16:18:12",
+   "edited_unixtime": "1794316692",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "VID_20261110_101316.mp4",
+   "file_size": 19570888,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 19058,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 84,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    {
+     "type": "bold",
+     "text": "\"Здесь звучит молитва\". Фильм РИА Новости о храмах Донбасса."
+    },
+    "\n\nБолее 200 православных храмов было разрушено в Донбассе за годы боевых действий. Некоторые - уничтожены полностью. К счастью, святыни активно восстанавливаются. Но фильм не только об этом. \n\nГероями ленты стали прихожане, священники и монахи - люди, которые, несмотря на смертельную опасность, продолжали совершать богослужения и спасать мирных жителей. Многие потеряли близких, лишились домов, но не утратили веру.\n\nПолную версию ",
+    {
+     "type": "text_link",
+     "text": "смотрите на нашем сайте",
+     "href": "https://ria.ru/20261110/khramy-2130268353.html"
+    },
+    ".\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "\"Здесь звучит молитва\". Фильм РИА Новости о храмах Донбасса."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nБолее 200 православных храмов было разрушено в Донбассе за годы боевых действий. Некоторые - уничтожены полностью. К счастью, святыни активно восстанавливаются. Но фильм не только об этом. \n\nГероями ленты стали прихожане, священники и монахи - люди, которые, несмотря на смертельную опасность, продолжали совершать богослужения и спасать мирных жителей. Многие потеряли близких, лишились домов, но не утратили веру.\n\nПолную версию "
+    },
+    {
+     "type": "text_link",
+     "text": "смотрите на нашем сайте",
+     "href": "https://ria.ru/20261110/khramy-2130268353.html"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 909,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 158,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349485,
+   "type": "message",
+   "date": "2026-11-10T10:36:40",
+   "date_unixtime": "1794296200",
+   "edited": "2026-11-10T10:36:58",
+   "edited_unixtime": "1794296218",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Евросоюз \"самовырезался\""
+    },
+    " - своей финансовой и военной поддержкой Украины он исключил себя из переговоров, ",
+    {
+     "type": "text_link",
+     "text": "заявили",
+     "href": "https://ria.ru/20261110/es-2130485236.html"
+    },
+    " РИА Новости в МИД России.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Евросоюз \"самовырезался\""
+    },
+    {
+     "type": "plain",
+     "text": " - своей финансовой и военной поддержкой Украины он исключил себя из переговоров, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявили",
+     "href": "https://ria.ru/20261110/es-2130485236.html"
+    },
+    {
+     "type": "plain",
+     "text": " РИА Новости в МИД России.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1284,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 87,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349486,
+   "type": "message",
+   "date": "2026-11-10T10:53:37",
+   "date_unixtime": "1794297217",
+   "edited": "2026-11-10T10:54:02",
+   "edited_unixtime": "1794297242",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Российская делегация ",
+    {
+     "type": "text_link",
+     "text": "прибыла",
+     "href": "https://ria.ru/20261110/peregovory-2130492767.html"
+    },
+    " на место проведения переговоров в Абу-Даби.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российская делегация "
+    },
+    {
+     "type": "text_link",
+     "text": "прибыла",
+     "href": "https://ria.ru/20261110/peregovory-2130492767.html"
+    },
+    {
+     "type": "plain",
+     "text": " на место проведения переговоров в Абу-Даби.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 675,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 55,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349487,
+   "type": "message",
+   "date": "2026-11-10T11:04:16",
+   "date_unixtime": "1794297856",
+   "edited": "2026-11-10T11:04:27",
+   "edited_unixtime": "1794297867",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 91481,
+   "width": 1280,
+   "height": 852,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Россия не питает иллюзий в отношении администрации Трампа, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/lavrov-2130491827.html"
+    },
+    {
+     "type": "bold",
+     "text": " Лавров."
+    },
+    "\n\nОн отметил, что даже при понимании глубинных противоречий лучше продолжать диалог.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Россия не питает иллюзий в отношении администрации Трампа, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/lavrov-2130491827.html"
+    },
+    {
+     "type": "bold",
+     "text": " Лавров."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nОн отметил, что даже при понимании глубинных противоречий лучше продолжать диалог.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 996,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 79,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349488,
+   "type": "message",
+   "date": "2026-11-10T11:13:15",
+   "date_unixtime": "1794298395",
+   "edited": "2026-11-10T11:22:56",
+   "edited_unixtime": "1794298976",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 87414,
+   "width": 1024,
+   "height": 570,
+   "text": [
+    "❗️Трехсторонние переговоры с участием делегаций России, США и Украины стартовали в Абу-Даби, сообщил источник РИА Новости.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "❗️Трехсторонние переговоры с участием делегаций России, США и Украины стартовали в Абу-Даби, сообщил источник РИА Новости.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1023,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 82,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349489,
+   "type": "message",
+   "date": "2026-11-10T11:18:15",
+   "date_unixtime": "1794298695",
+   "edited": "2026-11-10T11:28:45",
+   "edited_unixtime": "1794299325",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Гражданина Германии задержали по делу о гибели главврача \"КМ-Клиник\" в Новой Москве , "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/germaniya-2130501660.html"
+    },
+    {
+     "type": "bold",
+     "text": " в СК."
+    },
+    "\n\nТело главврача частной клиники ранее нашли со следами насильственной смерти - ей нанесли травмы головы и лица. \n\nВозбуждено уголовное дело об умышленном причинении тяжкого вреда здоровью, повлекшему смерть потерпевшего.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Гражданина Германии задержали по делу о гибели главврача \"КМ-Клиник\" в Новой Москве , "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/germaniya-2130501660.html"
+    },
+    {
+     "type": "bold",
+     "text": " в СК."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nТело главврача частной клиники ранее нашли со следами насильственной смерти - ей нанесли травмы головы и лица. \n\nВозбуждено уголовное дело об умышленном причинении тяжкого вреда здоровью, повлекшему смерть потерпевшего.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 604,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 59,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349490,
+   "type": "message",
+   "date": "2026-11-10T11:34:40",
+   "date_unixtime": "1794299680",
+   "edited": "2026-11-10T11:45:28",
+   "edited_unixtime": "1794300328",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "VID_20261110_114505.mp4",
+   "file_size": 10641277,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12715,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 68,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Мединский выразил надежду, что переговоры в Абу-Даби позволят продвинуться к миру в интересах народов России и Украины."
+    },
+    "\n\nОн также ",
+    {
+     "type": "text_link",
+     "text": "поблагодарил",
+     "href": "https://ria.ru/20261110/medinskiy-2130510743.html"
+    },
+    " США за миротворческие усилия.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Мединский выразил надежду, что переговоры в Абу-Даби позволят продвинуться к миру в интересах народов России и Украины."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nОн также "
+    },
+    {
+     "type": "text_link",
+     "text": "поблагодарил",
+     "href": "https://ria.ru/20261110/medinskiy-2130510743.html"
+    },
+    {
+     "type": "plain",
+     "text": " США за миротворческие усилия.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1272,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 124,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349491,
+   "type": "message",
+   "date": "2026-11-10T11:41:26",
+   "date_unixtime": "1794300086",
+   "edited": "2026-11-10T11:41:58",
+   "edited_unixtime": "1794300118",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349480,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 211734,
+   "width": 1280,
+   "height": 960,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Россиянин сутки шел по джунглям без воды"
+    },
+    " - мужчина ",
+    {
+     "type": "text_link",
+     "text": "рассказал",
+     "href": "https://ria.ru/20261110/myanma-2130510882.html"
+    },
+    " о своем побеге из скам-центра в Мьянме.\n\nПо словам собеседника РИА Новости, сбежать удалось после недели боев, когда начались разборки с конкурентами из другой местной группировки.\n\n",
+    {
+     "type": "blockquote",
+     "text": "Стреляли из всего, чего можно, РПГ, дроны, были снайперы, которые стреляли круглые сутки, если видели какое-то заметное движение внутри зданий... Некоторое количество китайцев погибло от взрывов дронов или от перестрелок.",
+     "collapsed": false
+    },
+    "\n\nЛюдям, которых держали в центре, представилась возможность уйти через джунгли большой группой. По дороге часть погибла, в том числе граждане Китая.\n\n",
+    {
+     "type": "blockquote",
+     "text": "\"У нас не было ни воды, ни еды, а двигаться без остановки под обстрелами дронов в жару было очень тяжело\", - рассказал он.",
+     "collapsed": false
+    },
+    "\n\nДобравшись до цивилизации он смог связаться с посольством.\n\nВ скам-центре пленников использовали для обмана американцев - мошенники вставляли его голос в видео и голосовые, с помощью которых потом выманивали деньги.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Россиянин сутки шел по джунглям без воды"
+    },
+    {
+     "type": "plain",
+     "text": " - мужчина "
+    },
+    {
+     "type": "text_link",
+     "text": "рассказал",
+     "href": "https://ria.ru/20261110/myanma-2130510882.html"
+    },
+    {
+     "type": "plain",
+     "text": " о своем побеге из скам-центра в Мьянме.\n\nПо словам собеседника РИА Новости, сбежать удалось после недели боев, когда начались разборки с конкурентами из другой местной группировки.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "Стреляли из всего, чего можно, РПГ, дроны, были снайперы, которые стреляли круглые сутки, если видели какое-то заметное движение внутри зданий... Некоторое количество китайцев погибло от взрывов дронов или от перестрелок.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nЛюдям, которых держали в центре, представилась возможность уйти через джунгли большой группой. По дороге часть погибла, в том числе граждане Китая.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "\"У нас не было ни воды, ни еды, а двигаться без остановки под обстрелами дронов в жару было очень тяжело\", - рассказал он.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nДобравшись до цивилизации он смог связаться с посольством.\n\nВ скам-центре пленников использовали для обмана американцев - мошенники вставляли его голос в видео и голосовые, с помощью которых потом выманивали деньги.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 689,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 52,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349492,
+   "type": "message",
+   "date": "2026-11-10T11:58:40",
+   "date_unixtime": "1794301120",
+   "edited": "2026-11-10T11:58:56",
+   "edited_unixtime": "1794301136",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "США нашли способы преодоления разногласий между Россией и Украиной, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/peregovory-2130513578.html"
+    },
+    {
+     "type": "bold",
+     "text": " Кушнер."
+    },
+    "\n\n",
+    {
+     "type": "blockquote",
+     "text": "\"Думаю, нам действительно удалось выявить и сократить разногласия по вопросам, в которых можно добиться прогресса, и у нас есть хорошие идеи относительно того, как их преодолеть\", - сказал он.",
+     "collapsed": false
+    },
+    "\n\nНа переговорах от США также присутствует главком сил НАТО в Европе Гринкевич - он ожидает продолжения прогресса в дискуссиях в военной сфере.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "США нашли способы преодоления разногласий между Россией и Украиной, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/peregovory-2130513578.html"
+    },
+    {
+     "type": "bold",
+     "text": " Кушнер."
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "\"Думаю, нам действительно удалось выявить и сократить разногласия по вопросам, в которых можно добиться прогресса, и у нас есть хорошие идеи относительно того, как их преодолеть\", - сказал он.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nНа переговорах от США также присутствует главком сил НАТО в Европе Гринкевич - он ожидает продолжения прогресса в дискуссиях в военной сфере.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 628,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 251,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349493,
+   "type": "message",
+   "date": "2026-11-10T12:04:15",
+   "date_unixtime": "1794301455",
+   "edited": "2026-11-10T12:09:47",
+   "edited_unixtime": "1794301787",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 138646,
+   "width": 1280,
+   "height": 1114,
+   "text": [
+    "❗️Армия России освободила Никольское в Сумской области, ",
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/svo-2130522480.html"
+    },
+    " в Минобороны.\n\nО потерях ВСУ за сутки - в нашей инфографике. ",
+    {
+     "type": "text_link",
+     "text": "\n\n",
+     "href": "https://max.ru/ria"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "❗️Армия России освободила Никольское в Сумской области, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщили",
+     "href": "https://ria.ru/20261110/svo-2130522480.html"
+    },
+    {
+     "type": "plain",
+     "text": " в Минобороны.\n\nО потерях ВСУ за сутки - в нашей инфографике. "
+    },
+    {
+     "type": "text_link",
+     "text": "\n\n",
+     "href": "https://max.ru/ria"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 996,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 114,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349494,
+   "type": "message",
+   "date": "2026-11-10T12:20:41",
+   "date_unixtime": "1794302441",
+   "edited": "2026-11-10T12:27:54",
+   "edited_unixtime": "1794302874",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Российская делегация примет решение о формате доклада Путину в зависимости от хода переговоров в Абу-Даби,",
+    {
+     "type": "text_link",
+     "text": " сообщил",
+     "href": "https://ria.ru/20261110/peskov-2130531176.html"
+    },
+    " Песков.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российская делегация примет решение о формате доклада Путину в зависимости от хода переговоров в Абу-Даби,"
+    },
+    {
+     "type": "text_link",
+     "text": " сообщил",
+     "href": "https://ria.ru/20261110/peskov-2130531176.html"
+    },
+    {
+     "type": "plain",
+     "text": " Песков.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 595,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 67,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349495,
+   "type": "message",
+   "date": "2026-11-10T12:41:50",
+   "date_unixtime": "1794303710",
+   "edited": "2026-11-10T12:44:01",
+   "edited_unixtime": "1794303841",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "VID_20261110_124339.mp4",
+   "file_size": 4102734,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12987,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 20,
+   "width": 720,
+   "height": 1280,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Один полицейский погиб, еще один ранен в результате "
+    },
+    {
+     "type": "text_link",
+     "text": "взрыва",
+     "href": "https://ria.ru/20261110/ispaniya-2130524348.html"
+    },
+    {
+     "type": "bold",
+     "text": " в одном из районов испанского Овьедо."
+    },
+    "\n\nВзрывчатка находилась в рюкзаке, пишут местные СМИ.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Один полицейский погиб, еще один ранен в результате "
+    },
+    {
+     "type": "text_link",
+     "text": "взрыва",
+     "href": "https://ria.ru/20261110/ispaniya-2130524348.html"
+    },
+    {
+     "type": "bold",
+     "text": " в одном из районов испанского Овьедо."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nВзрывчатка находилась в рюкзаке, пишут местные СМИ.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 537,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 98,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349496,
+   "type": "message",
+   "date": "2026-11-10T13:23:06",
+   "date_unixtime": "1794306186",
+   "edited": "2026-11-10T13:23:23",
+   "edited_unixtime": "1794306203",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349395,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Офис генпрокурора Украины "
+    },
+    {
+     "type": "text_link",
+     "text": "расследует ",
+     "href": "https://ria.ru/20261110/ukraina-2130553285.html?in=l"
+    },
+    {
+     "type": "bold",
+     "text": "дело о \"крышевании\" колл-центров"
+    },
+    " - там собираются проверить материалы расследования НАБУ.\n\nРанее руководитель подразделения детективов НАБУ Александр Абакумов заявил, что в рамках операции \"Карфаген\" они выложили не все - это лишь \"верхушка айсберга\".\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Офис генпрокурора Украины "
+    },
+    {
+     "type": "text_link",
+     "text": "расследует ",
+     "href": "https://ria.ru/20261110/ukraina-2130553285.html?in=l"
+    },
+    {
+     "type": "bold",
+     "text": "дело о \"крышевании\" колл-центров"
+    },
+    {
+     "type": "plain",
+     "text": " - там собираются проверить материалы расследования НАБУ.\n\nРанее руководитель подразделения детективов НАБУ Александр Абакумов заявил, что в рамках операции \"Карфаген\" они выложили не все - это лишь \"верхушка айсберга\".\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 574,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349497,
+   "type": "message",
+   "date": "2026-11-10T13:50:47",
+   "date_unixtime": "1794307847",
+   "edited": "2026-11-10T13:51:03",
+   "edited_unixtime": "1794307863",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Рекомендации по предупреждению и разобщению анклавов иностранцев подготовило МВД России для глав регионов, ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/kolokoltsev-2130571410.html"
+    },
+    " Колокольцев.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Рекомендации по предупреждению и разобщению анклавов иностранцев подготовило МВД России для глав регионов, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/kolokoltsev-2130571410.html"
+    },
+    {
+     "type": "plain",
+     "text": " Колокольцев.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1090,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349498,
+   "type": "message",
+   "date": "2026-11-10T14:10:05",
+   "date_unixtime": "1794309005",
+   "edited": "2026-11-10T14:12:24",
+   "edited_unixtime": "1794309144",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Вопрос о лишении Армении права голоса в ОДКБ рассмотрят в среду, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/odkb-2130590608.html"
+    },
+    {
+     "type": "bold",
+     "text": " Лавров."
+    },
+    "\n\nДаже если такое решение будет принято, Ереван сохранит право на коллективную безопасность, добавил он.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Вопрос о лишении Армении права голоса в ОДКБ рассмотрят в среду, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/odkb-2130590608.html"
+    },
+    {
+     "type": "bold",
+     "text": " Лавров."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nДаже если такое решение будет принято, Ереван сохранит право на коллективную безопасность, добавил он.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1235,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 179,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349499,
+   "type": "message",
+   "date": "2026-11-10T14:52:04",
+   "date_unixtime": "1794311524",
+   "edited": "2026-11-10T14:54:54",
+   "edited_unixtime": "1794311694",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 115965,
+   "width": 1024,
+   "height": 646,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Основные заявления Лаврова по итогам заседания Совета министров иностранных дел, Совета министров обороны и Комитета секретарей советов безопасности \nОДКБ:"
+    },
+    "\n\n▪️ Россия не согласна выходить на очередное перемирие в рамках украинского кризиса, не понимая, что будет дальше.\n\n▪️ Россия не пойдет просто на прекращение огня, европейцы ",
+    {
+     "type": "text_link",
+     "text": "пытаются",
+     "href": "https://ria.ru/20261110/lavrov-2130615676.html?in=l"
+    },
+    " купить Киеву время.\n\n▪️ Идея США сформулировать четкие параметры будущей архитектуры безопасности на переговорах в Абу-Даби абсолютно разумна.\n\n▪️ Страны-члены ОДКБ обсудили неуплату Арменией взносов в организацию и рассмотрят вопрос о лишении Армении права голоса\n\n▪️ ОДКБ не захлопывает дверь перед Арменией, несмотря на решение рассмотреть вопрос о праве голоса страны в организации.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Основные заявления Лаврова по итогам заседания Совета министров иностранных дел, Совета министров обороны и Комитета секретарей советов безопасности \nОДКБ:"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n▪️ Россия не согласна выходить на очередное перемирие в рамках украинского кризиса, не понимая, что будет дальше.\n\n▪️ Россия не пойдет просто на прекращение огня, европейцы "
+    },
+    {
+     "type": "text_link",
+     "text": "пытаются",
+     "href": "https://ria.ru/20261110/lavrov-2130615676.html?in=l"
+    },
+    {
+     "type": "plain",
+     "text": " купить Киеву время.\n\n▪️ Идея США сформулировать четкие параметры будущей архитектуры безопасности на переговорах в Абу-Даби абсолютно разумна.\n\n▪️ Страны-члены ОДКБ обсудили неуплату Арменией взносов в организацию и рассмотрят вопрос о лишении Армении права голоса\n\n▪️ ОДКБ не захлопывает дверь перед Арменией, несмотря на решение рассмотреть вопрос о праве голоса страны в организации.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 928,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 161,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349500,
+   "type": "message",
+   "date": "2026-11-10T15:20:36",
+   "date_unixtime": "1794313236",
+   "edited": "2026-11-10T15:22:58",
+   "edited_unixtime": "1794313378",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 111720,
+   "width": 1024,
+   "height": 691,
+   "text": [
+    "Делегации России и Украины на переговорах в Абу-Даби общались на русском языке, ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/peregovory-2130653976.html"
+    },
+    " источник РИА Новости.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Делегации России и Украины на переговорах в Абу-Даби общались на русском языке, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/peregovory-2130653976.html"
+    },
+    {
+     "type": "plain",
+     "text": " источник РИА Новости.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2378,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 108,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349501,
+   "type": "message",
+   "date": "2026-11-10T15:46:57",
+   "date_unixtime": "1794314817",
+   "edited": "2026-11-10T15:54:41",
+   "edited_unixtime": "1794315281",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "❗️Делегации России, США и Украины ",
+    {
+     "type": "text_link",
+     "text": "завершили",
+     "href": "https://ria.ru/20261110/ssha-2130664387.html"
+    },
+    " первый день переговоров в Абу-Даби. Они длились почти четыре часа.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "❗️Делегации России, США и Украины "
+    },
+    {
+     "type": "text_link",
+     "text": "завершили",
+     "href": "https://ria.ru/20261110/ssha-2130664387.html"
+    },
+    {
+     "type": "plain",
+     "text": " первый день переговоров в Абу-Даби. Они длились почти четыре часа.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1272,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 90,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349502,
+   "type": "message",
+   "date": "2026-11-10T16:16:45",
+   "date_unixtime": "1794316605",
+   "edited": "2026-11-10T16:16:58",
+   "edited_unixtime": "1794316618",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Руководитель крупнейшего животноводческого предприятия Херсонской области погиб от удара дрона ВСУ.\n\n",
+    {
+     "type": "blockquote",
+     "text": "\"Трагически погиб руководитель... предприятия... \"Асканийское\" Виталий Плугатарев\", - сообщил Сальдо. ",
+     "collapsed": false
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Руководитель крупнейшего животноводческого предприятия Херсонской области погиб от удара дрона ВСУ.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "\"Трагически погиб руководитель... предприятия... \"Асканийское\" Виталий Плугатарев\", - сообщил Сальдо. ",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1453,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 58,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349503,
+   "type": "message",
+   "date": "2026-11-10T16:55:16",
+   "date_unixtime": "1794318916",
+   "edited": "2026-11-10T17:05:53",
+   "edited_unixtime": "1794319553",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Трамп выступает за трехсторонний саммит с Россией и Китаем, ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/rubio-2130689424.html"
+    },
+    " Рубио.\n\nКак отметил госсекретарь, американский президент рассчитывает обсудить ядерное оружие.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Трамп выступает за трехсторонний саммит с Россией и Китаем, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/rubio-2130689424.html"
+    },
+    {
+     "type": "plain",
+     "text": " Рубио.\n\nКак отметил госсекретарь, американский президент рассчитывает обсудить ядерное оружие.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 742,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 106,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349504,
+   "type": "message",
+   "date": "2026-11-10T16:58:11",
+   "date_unixtime": "1794319091",
+   "edited": "2026-11-10T17:02:00",
+   "edited_unixtime": "1794319320",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349501,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 95358,
+   "width": 1280,
+   "height": 849,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Переговоры в Абу-Даби были продуктивными, "
+    },
+    "но многое еще предстоит сделать, ",
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/rubio-2130690308.html"
+    },
+    " Рубио.\n\n",
+    {
+     "type": "blockquote",
+     "text": "Предстоит проделать большую работу. Это не похоже на то, что что-то может быть решено в ближайшие 24 часа.",
+     "collapsed": false
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Переговоры в Абу-Даби были продуктивными, "
+    },
+    {
+     "type": "plain",
+     "text": "но многое еще предстоит сделать, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/rubio-2130690308.html"
+    },
+    {
+     "type": "plain",
+     "text": " Рубио.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "Предстоит проделать большую работу. Это не похоже на то, что что-то может быть решено в ближайшие 24 часа.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1068,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 237,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349505,
+   "type": "message",
+   "date": "2026-11-10T17:26:07",
+   "date_unixtime": "1794320767",
+   "edited": "2026-11-10T17:36:21",
+   "edited_unixtime": "1794321381",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Российские войска ",
+    {
+     "type": "text_link",
+     "text": "ударили",
+     "href": "https://ria.ru/20261110/ukraina-2130703240.html?in=l"
+    },
+    " по двум электроподстанциям в Черниговской области.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российские войска "
+    },
+    {
+     "type": "text_link",
+     "text": "ударили",
+     "href": "https://ria.ru/20261110/ukraina-2130703240.html?in=l"
+    },
+    {
+     "type": "plain",
+     "text": " по двум электроподстанциям в Черниговской области.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1355,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 163,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349506,
+   "type": "message",
+   "date": "2026-11-10T18:17:27",
+   "date_unixtime": "1794323847",
+   "edited": "2026-11-10T18:17:41",
+   "edited_unixtime": "1794323861",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Москвичей начнут оперативно информировать об угрозах, включая беспилотную и ракетную опасность, через ",
+    {
+     "type": "text_link",
+     "text": "канал",
+     "href": "https://max.ru/mossobyanin/AaHF3nUZfgM"
+    },
+    " Собянина в \"Максе\".\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Москвичей начнут оперативно информировать об угрозах, включая беспилотную и ракетную опасность, через "
+    },
+    {
+     "type": "text_link",
+     "text": "канал",
+     "href": "https://max.ru/mossobyanin/AaHF3nUZfgM"
+    },
+    {
+     "type": "plain",
+     "text": " Собянина в \"Максе\".\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 881,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 296,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349507,
+   "type": "message",
+   "date": "2026-11-10T18:50:15",
+   "date_unixtime": "1794325815",
+   "edited": "2026-11-10T18:50:28",
+   "edited_unixtime": "1794325828",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 81352,
+   "width": 1280,
+   "height": 853,
+   "text": [
+    {
+     "type": "bold",
+     "text": "\"Словакия не даст ни цента на кредит Украине\""
+    },
+    "\n\nФицо ",
+    {
+     "type": "text_link",
+     "text": "заявил,",
+     "href": "https://ria.ru/20261110/kredit-2130724775.html"
+    },
+    " что ему все равно на угрозы канцлера Мерца, если речь идет о защите интересов Словакии, Братислава не даст ни цента на новый кредит для Украины.\n\n",
+    {
+     "type": "blockquote",
+     "text": "Повторяю: ни цента, что касается кредита или дара для Украины, я говорю о €70 миллиардах... Точка… Он говорит, что заблокирует бюджет? Но это могу сделать и я.",
+     "collapsed": false
+    },
+    "\n\nМерц ранее угрожал заблокировать новый бюджет ЕС на 2028-2034 годы в случае, если все страны-члены не возьмут на себя обязательства по финансовой поддержке Украины.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "\"Словакия не даст ни цента на кредит Украине\""
+    },
+    {
+     "type": "plain",
+     "text": "\n\nФицо "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил,",
+     "href": "https://ria.ru/20261110/kredit-2130724775.html"
+    },
+    {
+     "type": "plain",
+     "text": " что ему все равно на угрозы канцлера Мерца, если речь идет о защите интересов Словакии, Братислава не даст ни цента на новый кредит для Украины.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "Повторяю: ни цента, что касается кредита или дара для Украины, я говорю о €70 миллиардах... Точка… Он говорит, что заблокирует бюджет? Но это могу сделать и я.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМерц ранее угрожал заблокировать новый бюджет ЕС на 2028-2034 годы в случае, если все страны-члены не возьмут на себя обязательства по финансовой поддержке Украины.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 2697,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 88,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349508,
+   "type": "message",
+   "date": "2026-11-10T19:10:06",
+   "date_unixtime": "1794327006",
+   "edited": "2026-11-10T19:23:06",
+   "edited_unixtime": "1794327786",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349504,
+   "text": [
+    "У российской делегации в Абу-Даби не было контактов с европейцами, ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/abu-dabi-2130731820.html"
+    },
+    " источник.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У российской делегации в Абу-Даби не было контактов с европейцами, "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://ria.ru/20261110/abu-dabi-2130731820.html"
+    },
+    {
+     "type": "plain",
+     "text": " источник.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1133,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 61,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349509,
+   "type": "message",
+   "date": "2026-11-10T19:15:07",
+   "date_unixtime": "1794327307",
+   "edited": "2026-11-10T19:18:55",
+   "edited_unixtime": "1794327535",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 151178,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Главные новости дня:"
+    },
+    "\n\n🔹Трехсторонние переговоры с участием делегаций России, США и Украины ",
+    {
+     "type": "text_link",
+     "text": "стартовали",
+     "href": "https://t.me/rian_ru/349488"
+    },
+    " в Абу-Даби - они продлятся два дня.\n\n🔹В первый день переговоры в Абу-Даби ",
+    {
+     "type": "text_link",
+     "text": "длились",
+     "href": "https://t.me/rian_ru/349501"
+    },
+    " почти четыре часа.\n\n🔹Переговоры в Абу-Даби были продуктивными,",
+    {
+     "type": "bold",
+     "text": " "
+    },
+    "но многое еще предстоит сделать, ",
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/rubio-2130690308.html"
+    },
+    " Рубио.\n\n🔹Зеленский ",
+    {
+     "type": "text_link",
+     "text": "назвал",
+     "href": "https://ria.ru/20261110/zelenskij-2130732043.html"
+    },
+    " конструктивным первый день переговоров в Абу-Даби.\n\n🔹Лавров ",
+    {
+     "type": "text_link",
+     "text": "выступил",
+     "href": "https://t.me/rian_ru/349499"
+    },
+    " на заседании Совета министров иностранных дел, Совета министров обороны и Комитета секретарей советов безопасности ОДКБ.\n\n🔹Армия России ",
+    {
+     "type": "text_link",
+     "text": "освободила",
+     "href": "https://t.me/rian_ru/349493"
+    },
+    " Никольское в Сумской области.\n\n🔹Пожилого диверсанта",
+    {
+     "type": "text_link",
+     "text": " поймала",
+     "href": "https://t.me/rian_ru/349483"
+    },
+    " ФСБ в Краснодарском крае.\n\n🔹Россиянин",
+    {
+     "type": "text_link",
+     "text": " рассказал",
+     "href": "https://t.me/rian_ru/349491"
+    },
+    " о своем побеге из скам-центра в Мьянме.\n\n🔹Один полицейский погиб в результате ",
+    {
+     "type": "text_link",
+     "text": "взрыва",
+     "href": "https://t.me/rian_ru/349495"
+    },
+    " в одном из районов испанского Овьедо.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Главные новости дня:"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n🔹Трехсторонние переговоры с участием делегаций России, США и Украины "
+    },
+    {
+     "type": "text_link",
+     "text": "стартовали",
+     "href": "https://t.me/rian_ru/349488"
+    },
+    {
+     "type": "plain",
+     "text": " в Абу-Даби - они продлятся два дня.\n\n🔹В первый день переговоры в Абу-Даби "
+    },
+    {
+     "type": "text_link",
+     "text": "длились",
+     "href": "https://t.me/rian_ru/349501"
+    },
+    {
+     "type": "plain",
+     "text": " почти четыре часа.\n\n🔹Переговоры в Абу-Даби были продуктивными,"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "plain",
+     "text": "но многое еще предстоит сделать, "
+    },
+    {
+     "type": "text_link",
+     "text": "заявил",
+     "href": "https://ria.ru/20261110/rubio-2130690308.html"
+    },
+    {
+     "type": "plain",
+     "text": " Рубио.\n\n🔹Зеленский "
+    },
+    {
+     "type": "text_link",
+     "text": "назвал",
+     "href": "https://ria.ru/20261110/zelenskij-2130732043.html"
+    },
+    {
+     "type": "plain",
+     "text": " конструктивным первый день переговоров в Абу-Даби.\n\n🔹Лавров "
+    },
+    {
+     "type": "text_link",
+     "text": "выступил",
+     "href": "https://t.me/rian_ru/349499"
+    },
+    {
+     "type": "plain",
+     "text": " на заседании Совета министров иностранных дел, Совета министров обороны и Комитета секретарей советов безопасности ОДКБ.\n\n🔹Армия России "
+    },
+    {
+     "type": "text_link",
+     "text": "освободила",
+     "href": "https://t.me/rian_ru/349493"
+    },
+    {
+     "type": "plain",
+     "text": " Никольское в Сумской области.\n\n🔹Пожилого диверсанта"
+    },
+    {
+     "type": "text_link",
+     "text": " поймала",
+     "href": "https://t.me/rian_ru/349483"
+    },
+    {
+     "type": "plain",
+     "text": " ФСБ в Краснодарском крае.\n\n🔹Россиянин"
+    },
+    {
+     "type": "text_link",
+     "text": " рассказал",
+     "href": "https://t.me/rian_ru/349491"
+    },
+    {
+     "type": "plain",
+     "text": " о своем побеге из скам-центра в Мьянме.\n\n🔹Один полицейский погиб в результате "
+    },
+    {
+     "type": "text_link",
+     "text": "взрыва",
+     "href": "https://t.me/rian_ru/349495"
+    },
+    {
+     "type": "plain",
+     "text": " в одном из районов испанского Овьедо.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 290,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 46,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349510,
+   "type": "message",
+   "date": "2026-11-10T19:52:32",
+   "date_unixtime": "1794329552",
+   "edited": "2026-11-10T20:02:59",
+   "edited_unixtime": "1794330179",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349224,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 108105,
+   "width": 1024,
+   "height": 733,
+   "text": [
+    "Защита Лерчек просит ФСИН разрешить блогеру выезд в Китай на лечение от рака, заявил РИА Новости ее адвокат.\n\nРанее Лерчек ",
+    {
+     "type": "text_link",
+     "text": "сообщала",
+     "href": "https://ria.ru/20261110/lerchek-2130718575.html"
+    },
+    " об ухудшении самочувствия после повторной химиотерапии.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Защита Лерчек просит ФСИН разрешить блогеру выезд в Китай на лечение от рака, заявил РИА Новости ее адвокат.\n\nРанее Лерчек "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщала",
+     "href": "https://ria.ru/20261110/lerchek-2130718575.html"
+    },
+    {
+     "type": "plain",
+     "text": " об ухудшении самочувствия после повторной химиотерапии.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1163,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 240,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 349511,
+   "type": "message",
+   "date": "2026-11-10T20:25:22",
+   "date_unixtime": "1794331522",
+   "edited": "2026-11-10T20:53:46",
+   "edited_unixtime": "1794333226",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "2026_11_10__z3c5lu1p.13c.mp4",
+   "file_size": 10436114,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13095,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 47,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    "Путин накануне саммита ОДКБ ",
+    {
+     "type": "text_link",
+     "text": "пригласил",
+     "href": "https://ria.ru/20261110/putin-2130740096.html"
+    },
+    " Лукашенко в резиденцию в Ново-Огарево.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Путин накануне саммита ОДКБ "
+    },
+    {
+     "type": "text_link",
+     "text": "пригласил",
+     "href": "https://ria.ru/20261110/putin-2130740096.html"
+    },
+    {
+     "type": "plain",
+     "text": " Лукашенко в резиденцию в Ново-Огарево.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1221,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 123,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349512,
+   "type": "message",
+   "date": "2026-11-10T20:51:56",
+   "date_unixtime": "1794333116",
+   "edited": "2026-11-10T20:54:08",
+   "edited_unixtime": "1794333248",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "reply_to_message_id": 349511,
+   "text": [
+    "Путин по итогам встречи ",
+    {
+     "type": "text_link",
+     "text": "пригласил",
+     "href": "https://ria.ru/20261110/putin-2130743757.html"
+    },
+    " Лукашенко на ужин к себе домой.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Путин по итогам встречи "
+    },
+    {
+     "type": "text_link",
+     "text": "пригласил",
+     "href": "https://ria.ru/20261110/putin-2130743757.html"
+    },
+    {
+     "type": "plain",
+     "text": " Лукашенко на ужин к себе домой.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1262,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 117,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349513,
+   "type": "message",
+   "date": "2026-11-10T21:00:07",
+   "date_unixtime": "1794333607",
+   "edited": "2026-11-10T21:00:36",
+   "edited_unixtime": "1794333636",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 148859,
+   "width": 805,
+   "height": 1280,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Спецоперация. Обстановка и "
+    },
+    {
+     "type": "text_link",
+     "text": "главные события",
+     "href": "https://ria.ru/20261110/spetsoperatsiya-2130576885.html"
+    },
+    {
+     "type": "bold",
+     "text": " на 10 ноября."
+    },
+    "\n\n▪️Российские войска освободили Никольское в Сумской области, сообщили в Минобороны.\n\n▪️Силы ПВО за сутки уничтожили 802 беспилотника и четыре крылатые ракеты Rusty Dagger ВСУ.\n\n▪️ВСУ за сутки потеряли 1295 военнослужащих. \n\n▪️ВКС России поразили насыпную переправу ВСУ в Запорожской области пятью авиабомбами.\n\n▪️Бойцы \"Центра\" эвакуировали из Белицкого пять мирных жителей.\n\n▪️Делегации России, США и Украины завершили первый день переговоров в Абу-Даби.\n\n▪️Россия не пойдет просто на прекращение огня, европейцы пытаются купить время Украине, заявил Лавров.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Спецоперация. Обстановка и "
+    },
+    {
+     "type": "text_link",
+     "text": "главные события",
+     "href": "https://ria.ru/20261110/spetsoperatsiya-2130576885.html"
+    },
+    {
+     "type": "bold",
+     "text": " на 10 ноября."
+    },
+    {
+     "type": "plain",
+     "text": "\n\n▪️Российские войска освободили Никольское в Сумской области, сообщили в Минобороны.\n\n▪️Силы ПВО за сутки уничтожили 802 беспилотника и четыре крылатые ракеты Rusty Dagger ВСУ.\n\n▪️ВСУ за сутки потеряли 1295 военнослужащих. \n\n▪️ВКС России поразили насыпную переправу ВСУ в Запорожской области пятью авиабомбами.\n\n▪️Бойцы \"Центра\" эвакуировали из Белицкого пять мирных жителей.\n\n▪️Делегации России, США и Украины завершили первый день переговоров в Абу-Даби.\n\n▪️Россия не пойдет просто на прекращение огня, европейцы пытаются купить время Украине, заявил Лавров.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 564,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 85,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349514,
+   "type": "message",
+   "date": "2026-11-10T21:00:07",
+   "date_unixtime": "1794333607",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 144649,
+   "width": 805,
+   "height": 1280,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 349515,
+   "type": "message",
+   "date": "2026-11-10T21:00:07",
+   "date_unixtime": "1794333607",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 170590,
+   "width": 1280,
+   "height": 758,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 349516,
+   "type": "message",
+   "date": "2026-11-10T21:53:55",
+   "date_unixtime": "1794336835",
+   "edited": "2026-11-10T22:12:46",
+   "edited_unixtime": "1794337966",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    {
+     "type": "bold",
+     "text": "Умерший в августе кандидат лидирует на выборах в совет округа в Калифорнии."
+    },
+    "\n\nБрюс Джудичи скончался после несчастного случая, но несмотря на это, штаб призвал сторонников все равно ",
+    {
+     "type": "text_link",
+     "text": "голосовать",
+     "href": "https://ria.ru/20261110/ssha--2130750118.html"
+    },
+    " за него. Кандидат пока набирает 56,99%, в то время как его соперник Клайд Клэпп получает 43,01%. \n\nВ случае победы Джудичи право назначить временно исполняющего обязанности руководителя округа до избрания преемника перейдет к губернатору штата.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Умерший в августе кандидат лидирует на выборах в совет округа в Калифорнии."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nБрюс Джудичи скончался после несчастного случая, но несмотря на это, штаб призвал сторонников все равно "
+    },
+    {
+     "type": "text_link",
+     "text": "голосовать",
+     "href": "https://ria.ru/20261110/ssha--2130750118.html"
+    },
+    {
+     "type": "plain",
+     "text": " за него. Кандидат пока набирает 56,99%, в то время как его соперник Клайд Клэпп получает 43,01%. \n\nВ случае победы Джудичи право назначить временно исполняющего обязанности руководителя округа до избрания преемника перейдет к губернатору штата.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 477,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 153,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349517,
+   "type": "message",
+   "date": "2026-11-10T22:07:23",
+   "date_unixtime": "1794337643",
+   "edited": "2026-11-10T22:09:31",
+   "edited_unixtime": "1794337771",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Послу Молдавии в Москве заявили ",
+    {
+     "type": "text_link",
+     "text": "протест",
+     "href": "https://ria.ru/20261110/mid-2130749654.html"
+    },
+    " из-за объявления российского дипломата персоной нон грата.\n\n",
+    {
+     "type": "blockquote",
+     "text": "\"Российская сторона, исходя из принципа взаимности, объявляет неприемлемым сотрудника посольства Молдавии в России\", - подчеркнули в МИД.",
+     "collapsed": false
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Послу Молдавии в Москве заявили "
+    },
+    {
+     "type": "text_link",
+     "text": "протест",
+     "href": "https://ria.ru/20261110/mid-2130749654.html"
+    },
+    {
+     "type": "plain",
+     "text": " из-за объявления российского дипломата персоной нон грата.\n\n"
+    },
+    {
+     "type": "blockquote",
+     "text": "\"Российская сторона, исходя из принципа взаимности, объявляет неприемлемым сотрудника посольства Молдавии в России\", - подчеркнули в МИД.",
+     "collapsed": false
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 956,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 51,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349518,
+   "type": "message",
+   "date": "2026-11-10T22:29:03",
+   "date_unixtime": "1794338943",
+   "edited": "2026-11-10T22:29:35",
+   "edited_unixtime": "1794338975",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 163120,
+   "width": 1024,
+   "height": 669,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Заморозки придут в Москву ночью."
+    },
+    "\n\nАвтомобилистов ",
+    {
+     "type": "text_link",
+     "text": "призывают",
+     "href": "https://ria.ru/20261110/moskva-2130747550.html"
+    },
+    " быть внимательными на дорогах и строго соблюдать скоростной режим и дистанцию.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Заморозки придут в Москву ночью."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nАвтомобилистов "
+    },
+    {
+     "type": "text_link",
+     "text": "призывают",
+     "href": "https://ria.ru/20261110/moskva-2130747550.html"
+    },
+    {
+     "type": "plain",
+     "text": " быть внимательными на дорогах и строго соблюдать скоростной режим и дистанцию.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 413,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 76,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 349519,
+   "type": "message",
+   "date": "2026-11-10T23:21:53",
+   "date_unixtime": "1794342113",
+   "edited": "2026-11-10T23:31:42",
+   "edited_unixtime": "1794342702",
+   "from": "РИА Новости",
+   "from_id": "channel1101170442",
+   "text": [
+    "Взрывы гремят в Кривом Роге и подконтрольном ВСУ Запорожье.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    " / ",
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Взрывы гремят в Кривом Роге и подконтрольном ВСУ Запорожье.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔹",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться",
+     "href": "https://t.me/rian_ru"
+    },
+    {
+     "type": "plain",
+     "text": " / "
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в \"Максе\"",
+     "href": "https://max.ru/ria"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 1004,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 122,
+      "emoji": "👎"
+     }
+    ]
+  }
+ ]
+}

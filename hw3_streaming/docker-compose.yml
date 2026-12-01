@@ -1,0 +1,7 @@
+# Локальный брокер Kafka в режиме KRaft (без ZooKeeper): docker compose up -d
+services:
+  kafka:
+    image: apache/kafka:3.7.2
+    container_name: hw3-kafka
+    ports:
+      - "9092:9092"

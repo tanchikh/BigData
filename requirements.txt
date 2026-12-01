@@ -1,0 +1,10 @@
+# Python 3.11, Java 17 (или 11)
+pyspark==3.5.8
+jupyterlab
+numpy==1.26.4
+pandas==2.2.3
+folium==1.0.0
+shapely==2.0.7
+telethon==1.24.0
+kafka-python==2.0.2
+truststore>=0.10

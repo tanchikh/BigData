@@ -1,0 +1,19 @@
+# большие файлы данных: в GitHub не помещаются (лимит 100 МБ), лежат только локально
+data/amazon/
+data/ml-latest/
+data/citibike/*.csv
+data/raw/
+# результаты расчётов
+outputs/
+# окружение, инструменты, сессии Telegram
+.venv*/
+.tools/
+.telegram/
+*.session
+*.session-journal
+.env
+**/.ipynb_checkpoints/
+**/__pycache__/
+spark-warehouse/
+metastore_db/
+derby.log

@@ -1,0 +1,6079 @@
+{
+ "name": "НТВ",
+ "type": "public_channel",
+ "id": 1054549314,
+ "messages": [
+  {
+   "id": 181115,
+   "type": "message",
+   "date": "2026-11-10T08:00:29",
+   "date_unixtime": "1794286829",
+   "edited": "2026-11-10T08:01:50",
+   "edited_unixtime": "1794286910",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Российская делегация накануне прибыла в Абу-Даби, где сегодня должен стартовать новый раунд трехсторонних переговоров по украинскому урегулированию.\n\nДелегацию возглавляет помощник президента Владимир Мединский. Как ",
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://t.me/ntvnews/181087"
+    },
+    " глава МИД Сергей Лавров, основной темой встречи станут вопросы безопасности России, Украины и всего региона. Это инициатива американской стороны.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российская делегация накануне прибыла в Абу-Даби, где сегодня должен стартовать новый раунд трехсторонних переговоров по украинскому урегулированию.\n\nДелегацию возглавляет помощник президента Владимир Мединский. Как "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщил",
+     "href": "https://t.me/ntvnews/181087"
+    },
+    {
+     "type": "plain",
+     "text": " глава МИД Сергей Лавров, основной темой встречи станут вопросы безопасности России, Украины и всего региона. Это инициатива американской стороны.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 41,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 181116,
+   "type": "message",
+   "date": "2026-11-10T08:06:20",
+   "date_unixtime": "1794287180",
+   "edited": "2026-11-10T08:06:59",
+   "edited_unixtime": "1794287219",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "pu_mvd_hqFzFBPf21nQSBKbk8_lo.mp4",
+   "file_size": 15641023,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8236,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 155,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Владимир Путин поздравил ветеранов, личный состав и гражданский персонал МВД России с Днем сотрудника органов внутренних дел.\n\nПрезидент поблагодарил их за верность служебному долгу и готовность немедленно прийти на помощь людям. Также он отметил, что в России и дальше будут повышать престиж профессии.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Владимир Путин поздравил ветеранов, личный состав и гражданский персонал МВД России с Днем сотрудника органов внутренних дел.\n\nПрезидент поблагодарил их за верность служебному долгу и готовность немедленно прийти на помощь людям. Также он отметил, что в России и дальше будут повышать престиж профессии.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 53,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 20,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181117,
+   "type": "message",
+   "date": "2026-11-10T08:16:05",
+   "date_unixtime": "1794287765",
+   "edited": "2026-11-10T08:17:20",
+   "edited_unixtime": "1794287840",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181110,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 164305,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "Глава МИД Чехии Мацинка извинился ",
+    {
+     "type": "text_link",
+     "text": "за оскорбительные слова",
+     "href": "https://t.me/ntvnews/181110"
+    },
+    " о российских хоккеистках, которых он назвал «мужеподобными». Перед этим на него обрушилась волна критики — как в самой Чехии, так и за рубежом. \n\n",
+    {
+     "type": "italic",
+     "text": "«Хотя я говорил о российских хоккеистках, а не о чешских, но, думаю, сейчас это совершенно неважно. Я вижу, как интерпретация моих высказываний ударила по всему чешскому женскому хоккею, а также по всему спортивному миру. Должен сказать, что я действительно сожалею об этом»"
+    },
+    ", — цитируют чиновника чешские СМИ.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Глава МИД Чехии Мацинка извинился "
+    },
+    {
+     "type": "text_link",
+     "text": "за оскорбительные слова",
+     "href": "https://t.me/ntvnews/181110"
+    },
+    {
+     "type": "plain",
+     "text": " о российских хоккеистках, которых он назвал «мужеподобными». Перед этим на него обрушилась волна критики — как в самой Чехии, так и за рубежом. \n\n"
+    },
+    {
+     "type": "italic",
+     "text": "«Хотя я говорил о российских хоккеистках, а не о чешских, но, думаю, сейчас это совершенно неважно. Я вижу, как интерпретация моих высказываний ударила по всему чешскому женскому хоккею, а также по всему спортивному миру. Должен сказать, что я действительно сожалею об этом»"
+    },
+    {
+     "type": "plain",
+     "text": ", — цитируют чиновника чешские СМИ.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 62,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 28,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🗿"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 181118,
+   "type": "message",
+   "date": "2026-11-10T08:22:05",
+   "date_unixtime": "1794288125",
+   "edited": "2026-11-10T08:22:16",
+   "edited_unixtime": "1794288136",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Переговоры по Украине в Абу-Даби начнутся в 10:50 по московскому времени, сообщает ТАСС.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Переговоры по Украине в Абу-Даби начнутся в 10:50 по московскому времени, сообщает ТАСС.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181119,
+   "type": "message",
+   "date": "2026-11-10T08:38:45",
+   "date_unixtime": "1794289125",
+   "edited": "2026-11-10T08:39:14",
+   "edited_unixtime": "1794289154",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Российские войска продолжили наносить удары по объектам энергетической инфраструктуры Украины и морским судам, используемым в интересах ВСУ, сообщает Минобороны.\n\n▪️Были поражены четыре электроподстанции в Киевской, Днепропетровской и Полтавской областях.\n\n▪️Также в акватории Чёрного моря поражены два сухогруза и танкер, которые перевозили грузы двойного назначения, вооружения и ГСМ.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российские войска продолжили наносить удары по объектам энергетической инфраструктуры Украины и морским судам, используемым в интересах ВСУ, сообщает Минобороны.\n\n▪️Были поражены четыре электроподстанции в Киевской, Днепропетровской и Полтавской областях.\n\n▪️Также в акватории Чёрного моря поражены два сухогруза и танкер, которые перевозили грузы двойного назначения, вооружения и ГСМ.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 44,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181120,
+   "type": "message",
+   "date": "2026-11-10T09:03:10",
+   "date_unixtime": "1794290590",
+   "edited": "2026-11-10T09:05:11",
+   "edited_unixtime": "1794290711",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 102565,
+   "width": 761,
+   "height": 1280,
+   "text": [
+    "Российская делегация в Абу-Даби состоит из 11 человек, сообщает RT и публикует список всех членов переговорной группы.\n\nВ ОАЭ от России отправились помощник президента Владимир Мединский (глава делегации), а также представители МИД, ФСБ и Минобороны.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российская делегация в Абу-Даби состоит из 11 человек, сообщает RT и публикует список всех членов переговорной группы.\n\nВ ОАЭ от России отправились помощник президента Владимир Мединский (глава делегации), а также представители МИД, ФСБ и Минобороны.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 43,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝"
+     }
+    ]
+  },
+  {
+   "id": 181121,
+   "type": "message",
+   "date": "2026-11-10T09:09:58",
+   "date_unixtime": "1794290998",
+   "edited": "2026-11-10T09:17:04",
+   "edited_unixtime": "1794291424",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Силами ПВО за ночь уничтожены ",
+    {
+     "type": "bold",
+     "text": "155 "
+    },
+    "украинских БПЛА над российскими регионами, сообщило Минобороны.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Силами ПВО за ночь уничтожены "
+    },
+    {
+     "type": "bold",
+     "text": "155 "
+    },
+    {
+     "type": "plain",
+     "text": "украинских БПЛА над российскими регионами, сообщило Минобороны.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 25,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 181122,
+   "type": "message",
+   "date": "2026-11-10T09:14:08",
+   "date_unixtime": "1794291248",
+   "edited": "2026-11-10T09:15:35",
+   "edited_unixtime": "1794291335",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 190356,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "Украина может получить только такие гарантии безопасности, с которыми будет согласна Россия, заявил американский госсекретарь Рубио.\n\nОн отметил, что гарантии безопасности — это ключевое условие урегулирования, но США пока не согласовали окончательный план.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Украина может получить только такие гарантии безопасности, с которыми будет согласна Россия, заявил американский госсекретарь Рубио.\n\nОн отметил, что гарантии безопасности — это ключевое условие урегулирования, но США пока не согласовали окончательный план.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 78,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👌"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181123,
+   "type": "message",
+   "date": "2026-11-10T09:50:13",
+   "date_unixtime": "1794293413",
+   "edited": "2026-11-10T09:53:00",
+   "edited_unixtime": "1794293580",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 128867,
+   "width": 1192,
+   "height": 1214,
+   "text": [
+    "У США и Китая возникли разногласия по возможной встрече Трампа, Си Цзиньпина и Путина на полях саммита Азиатско-Тихоокеанского экономического сотрудничества, пишет The Wall Street Journal.\n\nПо информации источников издания, Пекин настаивает, чтобы саммит с участием лидеров проходил по четкому сценарию, где каждый зачитывал бы подготовленное заявление без дискуссий. Это объясняют тем, что Си Цзиньпин якобы хочет исключить фактор непредсказуемости на трехсторонней встрече. Вашингтон, напротив, предпочитает более свободный формат с обменом мнениями.\n\nЕще одно разногласие, уточняет WSJ, связано с контролем над ядерными вооружениями. Трамп заявлял, что рассчитывает обсудить «многое, включая денуклеаризацию», но Пекин обсуждать эту тему не готов.\n\nСаммит пройдет с 17 по 18 ноября в китайском Шэньчжэне. Ранее в Кремле ",
+    {
+     "type": "text_link",
+     "text": "сообщали",
+     "href": "https://t.me/ntvnews/180781"
+    },
+    ", что работа по организации трехсторонней встречи уже ведется.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "У США и Китая возникли разногласия по возможной встрече Трампа, Си Цзиньпина и Путина на полях саммита Азиатско-Тихоокеанского экономического сотрудничества, пишет The Wall Street Journal.\n\nПо информации источников издания, Пекин настаивает, чтобы саммит с участием лидеров проходил по четкому сценарию, где каждый зачитывал бы подготовленное заявление без дискуссий. Это объясняют тем, что Си Цзиньпин якобы хочет исключить фактор непредсказуемости на трехсторонней встрече. Вашингтон, напротив, предпочитает более свободный формат с обменом мнениями.\n\nЕще одно разногласие, уточняет WSJ, связано с контролем над ядерными вооружениями. Трамп заявлял, что рассчитывает обсудить «многое, включая денуклеаризацию», но Пекин обсуждать эту тему не готов.\n\nСаммит пройдет с 17 по 18 ноября в китайском Шэньчжэне. Ранее в Кремле "
+    },
+    {
+     "type": "text_link",
+     "text": "сообщали",
+     "href": "https://t.me/ntvnews/180781"
+    },
+    {
+     "type": "plain",
+     "text": ", что работа по организации трехсторонней встречи уже ведется.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181124,
+   "type": "message",
+   "date": "2026-11-10T10:07:59",
+   "date_unixtime": "1794294479",
+   "edited": "2026-11-10T10:08:57",
+   "edited_unixtime": "1794294537",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "fsb2_hqGYffzG5ULLaq4uP2_lo.mp4",
+   "file_size": 21951044,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 10710,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 218,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "В Краснодарском крае задержали и арестовали 69-летнего агента Киева, готовившего убийство российского военнослужащего, сообщает ФСБ.\n\nЭто гражданин России, у которого был украинский ВНЖ. В Киеве он связался с сотрудниками украинской разведки, после чего отправился на Кубань, чтобы собирать информацию о береговой линии Черноморского побережья. Затем ему поручили забрать бомбу из тайника и подорвать военнослужащего.\n\nЗаведено дело о государственной измене.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В Краснодарском крае задержали и арестовали 69-летнего агента Киева, готовившего убийство российского военнослужащего, сообщает ФСБ.\n\nЭто гражданин России, у которого был украинский ВНЖ. В Киеве он связался с сотрудниками украинской разведки, после чего отправился на Кубань, чтобы собирать информацию о береговой линии Черноморского побережья. Затем ему поручили забрать бомбу из тайника и подорвать военнослужащего.\n\nЗаведено дело о государственной измене.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 70,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏"
+     }
+    ]
+  },
+  {
+   "id": 181125,
+   "type": "message",
+   "date": "2026-11-10T10:21:08",
+   "date_unixtime": "1794295268",
+   "edited": "2026-11-10T10:21:17",
+   "edited_unixtime": "1794295277",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Объект промышленности поврежден в Новгородской области из-за атаки вражеских БПЛА, пострадавших нет, сообщил губернатор.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Объект промышленности поврежден в Новгородской области из-за атаки вражеских БПЛА, пострадавших нет, сообщил губернатор.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 57,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😭"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝"
+     }
+    ]
+  },
+  {
+   "id": 181126,
+   "type": "message",
+   "date": "2026-11-10T10:40:35",
+   "date_unixtime": "1794296435",
+   "edited": "2026-11-10T10:41:40",
+   "edited_unixtime": "1794296500",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 138482,
+   "width": 1280,
+   "height": 960,
+   "text": [
+    "Делегация Украины в Абу-Даби проводит встречу с представителями ЕС, США и НАТО перед началом запланированных трехсторонних переговоров. \n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Делегация Украины в Абу-Даби проводит встречу с представителями ЕС, США и НАТО перед началом запланированных трехсторонних переговоров. \n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181127,
+   "type": "message",
+   "date": "2026-11-10T10:49:55",
+   "date_unixtime": "1794296995",
+   "edited": "2026-11-10T10:52:26",
+   "edited_unixtime": "1794297146",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Члены ",
+    {
+     "type": "text_link",
+     "text": "российской делегации",
+     "href": "https://t.me/ntvnews/181120"
+    },
+    " отправились на место переговоров с США и Украиной в Абу-Даби, сообщает ТАСС.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Члены "
+    },
+    {
+     "type": "text_link",
+     "text": "российской делегации",
+     "href": "https://t.me/ntvnews/181120"
+    },
+    {
+     "type": "plain",
+     "text": " отправились на место переговоров с США и Украиной в Абу-Даби, сообщает ТАСС.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 20,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181128,
+   "type": "message",
+   "date": "2026-11-10T10:53:21",
+   "date_unixtime": "1794297201",
+   "edited": "2026-11-10T10:53:43",
+   "edited_unixtime": "1794297223",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 33131,
+   "width": 877,
+   "height": 936,
+   "text": [
+    "Тело главврача частной клиники «КМ-клиник» Марины Каган с признаками насильственной смерти нашли в частном доме в Новой Москве, пишут СМИ.\n\nПредварительно, в убийстве подозревают знакомого женщины. Сейчас на месте работают следователи и криминалисты, заведено уголовное дело.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Тело главврача частной клиники «КМ-клиник» Марины Каган с признаками насильственной смерти нашли в частном доме в Новой Москве, пишут СМИ.\n\nПредварительно, в убийстве подозревают знакомого женщины. Сейчас на месте работают следователи и криминалисты, заведено уголовное дело.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 65,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181129,
+   "type": "message",
+   "date": "2026-11-10T10:57:56",
+   "date_unixtime": "1794297476",
+   "edited": "2026-11-10T11:03:06",
+   "edited_unixtime": "1794297786",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Участники переговоров в Абу-Даби будут обсуждать вопросы обеспечения коллективной безопасности, заявил Лавров.\n\nМосква надеется, что у Вашингтона хватит решимости продолжать диалог, отметил министр.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Участники переговоров в Абу-Даби будут обсуждать вопросы обеспечения коллективной безопасности, заявил Лавров.\n\nМосква надеется, что у Вашингтона хватит решимости продолжать диалог, отметил министр.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181130,
+   "type": "message",
+   "date": "2026-11-10T11:14:48",
+   "date_unixtime": "1794298488",
+   "edited": "2026-11-10T11:25:49",
+   "edited_unixtime": "1794299149",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "❗️В Абу-Даби стартовали трехсторонние переговоры с участием делегаций России, США и Украины.\n\nНашу делегацию возглавляет Владимир Мединский, а всего в переговорной группе от России 11 человек.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "❗️В Абу-Даби стартовали трехсторонние переговоры с участием делегаций России, США и Украины.\n\nНашу делегацию возглавляет Владимир Мединский, а всего в переговорной группе от России 11 человек.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝"
+     }
+    ]
+  },
+  {
+   "id": 181131,
+   "type": "message",
+   "date": "2026-11-10T11:28:32",
+   "date_unixtime": "1794299312",
+   "edited": "2026-11-10T11:28:48",
+   "edited_unixtime": "1794299328",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 220659,
+   "width": 2554,
+   "height": 1520,
+   "text": [
+    "Первое фото из Абу-Даби, где начались трехсторонние переговоры по Украине.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Первое фото из Абу-Даби, где начались трехсторонние переговоры по Украине.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 50,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181132,
+   "type": "message",
+   "date": "2026-11-10T11:36:52",
+   "date_unixtime": "1794299812",
+   "edited": "2026-11-10T11:38:07",
+   "edited_unixtime": "1794299887",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Мединский поблагодарил США за миротворческие усилия и выразил надежду, что переговоры в Абу-Даби позволят продвинуться к миру в интересах народов России и Украины.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Мединский поблагодарил США за миротворческие усилия и выразил надежду, что переговоры в Абу-Даби позволят продвинуться к миру в интересах народов России и Украины.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 48,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨"
+     }
+    ]
+  },
+  {
+   "id": 181133,
+   "type": "message",
+   "date": "2026-11-10T11:45:01",
+   "date_unixtime": "1794300301",
+   "edited": "2026-11-10T11:47:08",
+   "edited_unixtime": "1794300428",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181132,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "pere2 (1).mp4",
+   "file_size": 18898164,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 8686,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 67,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "Вступительное слово главы российской делегации в Абу-Даби.\n\nВладимир Мединский отметил, что на этих переговорах представителей России стало больше.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Вступительное слово главы российской делегации в Абу-Даби.\n\nВладимир Мединский отметил, что на этих переговорах представителей России стало больше.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 29,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🌚"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181134,
+   "type": "message",
+   "date": "2026-11-10T12:00:50",
+   "date_unixtime": "1794301250",
+   "edited": "2026-11-10T12:04:20",
+   "edited_unixtime": "1794301460",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "США нашли способы преодоления разногласий между Россией и Украиной, утверждает американский переговорщик Кушнер в Абу-Даби.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "США нашли способы преодоления разногласий между Россией и Украиной, утверждает американский переговорщик Кушнер в Абу-Даби.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 30,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤨"
+     }
+    ]
+  },
+  {
+   "id": 181135,
+   "type": "message",
+   "date": "2026-11-10T12:04:28",
+   "date_unixtime": "1794301468",
+   "edited": "2026-11-10T12:08:29",
+   "edited_unixtime": "1794301709",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "⚡️Российская армия взяла под контроль Никольское в Сумской области, сообщили в Минобороны.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "⚡️Российская армия взяла под контроль Никольское в Сумской области, сообщили в Минобороны.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 41,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 181136,
+   "type": "message",
+   "date": "2026-11-10T12:10:08",
+   "date_unixtime": "1794301808",
+   "edited": "2026-11-10T12:10:24",
+   "edited_unixtime": "1794301824",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Силы ПВО за сутки уничтожили четыре американские крылатые ракеты Rusty Dagger (дальность полета до 900 км), а также два безэкипажных катера в Чёрном море, сообщили в Минобороны. \n\nВ зоне СВО войска противника потеряли за сутки почти 1300 человек. \n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Силы ПВО за сутки уничтожили четыре американские крылатые ракеты Rusty Dagger (дальность полета до 900 км), а также два безэкипажных катера в Чёрном море, сообщили в Минобороны. \n\nВ зоне СВО войска противника потеряли за сутки почти 1300 человек. \n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 44,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🌚"
+     }
+    ]
+  },
+  {
+   "id": 181137,
+   "type": "message",
+   "date": "2026-11-10T12:22:55",
+   "date_unixtime": "1794302575",
+   "edited": "2026-11-10T12:59:01",
+   "edited_unixtime": "1794304741",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181128,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 103673,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    "30-летнего гражданина Германии задержали по подозрению в ",
+    {
+     "type": "text_link",
+     "text": "убийстве главврача",
+     "href": "https://t.me/ntvnews/181128"
+    },
+    " частной клиники «КМ-клиник» Марины Каган, сообщили в столичном СК.\n\nСМИ пишут, что подозреваемый был пациентом клиники и жил в доме 60-летней женщины. \n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "30-летнего гражданина Германии задержали по подозрению в "
+    },
+    {
+     "type": "text_link",
+     "text": "убийстве главврача",
+     "href": "https://t.me/ntvnews/181128"
+    },
+    {
+     "type": "plain",
+     "text": " частной клиники «КМ-клиник» Марины Каган, сообщили в столичном СК.\n\nСМИ пишут, что подозреваемый был пациентом клиники и жил в доме 60-летней женщины. \n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 40,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 181138,
+   "type": "message",
+   "date": "2026-11-10T12:27:08",
+   "date_unixtime": "1794302828",
+   "edited": "2026-11-10T12:27:46",
+   "edited_unixtime": "1794302866",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181131,
+   "text": [
+    "Москва не будет раскрывать подробности переговоров в Абу-Даби до их завершения, заявил Песков.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Москва не будет раскрывать подробности переговоров в Абу-Даби до их завершения, заявил Песков.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 48,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👌"
+     }
+    ]
+  },
+  {
+   "id": 181139,
+   "type": "message",
+   "date": "2026-11-10T12:47:47",
+   "date_unixtime": "1794304067",
+   "edited": "2026-11-10T12:48:00",
+   "edited_unixtime": "1794304080",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Компания «Ветбиохим» подтвердила гибель 128 собак после вакцинации препаратом «Мультикан-8». Всего было получено 177 обращений от владельцев погибших животных, а компенсации уже выплатили 104 из них.\n\nРанее сотни собак по всей России пострадали из-за вакцины, предназначенной для профилактики чумы, бешенства и других тяжелых заболеваний. Некоторые животные погибли.\n\nРоссельхознадзор ",
+    {
+     "type": "text_link",
+     "text": "обнаружил",
+     "href": "https://t.me/ntvnews/178420"
+    },
+    " в 20-й серии вакцины смертельный для собак вирус болезни Ауески. Выяснилось, что эта серия продавалась по фейковому паспорту качества. Затем компания-производитель «Ветбиохим» приостановила выпуск препарата.\n\n",
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Компания «Ветбиохим» подтвердила гибель 128 собак после вакцинации препаратом «Мультикан-8». Всего было получено 177 обращений от владельцев погибших животных, а компенсации уже выплатили 104 из них.\n\nРанее сотни собак по всей России пострадали из-за вакцины, предназначенной для профилактики чумы, бешенства и других тяжелых заболеваний. Некоторые животные погибли.\n\nРоссельхознадзор "
+    },
+    {
+     "type": "text_link",
+     "text": "обнаружил",
+     "href": "https://t.me/ntvnews/178420"
+    },
+    {
+     "type": "plain",
+     "text": " в 20-й серии вакцины смертельный для собак вирус болезни Ауески. Выяснилось, что эта серия продавалась по фейковому паспорту качества. Затем компания-производитель «Ветбиохим» приостановила выпуск препарата.\n\n"
+    },
+    {
+     "type": "bold",
+     "text": "🟩"
+    },
+    {
+     "type": "bold",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "bold",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 47,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 37,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "💯"
+     }
+    ]
+  },
+  {
+   "id": 181140,
+   "type": "message",
+   "date": "2026-11-10T12:54:22",
+   "date_unixtime": "1794304462",
+   "edited": "2026-11-10T12:54:54",
+   "edited_unixtime": "1794304494",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "forwarded_from": "Украина.ру",
+   "forwarded_from_id": "channel1175084215",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "768757856785.mp4",
+   "file_size": 3265301,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9799,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 7,
+   "width": 1080,
+   "height": 1920,
+   "text": [
+    {
+     "type": "bold",
+     "text": "⚡️"
+    },
+    {
+     "type": "bold",
+     "text": " Теракт в испанском городе Овьедо"
+    },
+    "\n\nОдин полицейский погиб, еще один ранен в результате взрыва в одном из районов города.\n\nВзрывчатка находилась в рюкзаке, пишут местные СМИ.\n\n",
+    {
+     "type": "text_link",
+     "text": "Украина.ру ",
+     "href": "http://t.me/ukr_2025_ru"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    {
+     "type": "text_link",
+     "text": " ",
+     "href": "http://t.me/ukr_2025_ru"
+    },
+    {
+     "type": "text_link",
+     "text": "Аналитика",
+     "href": "https://t.me/exclusive_ukraina_ru"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    {
+     "type": "text_link",
+     "text": "Видео",
+     "href": "https://t.me/podcast_ukrainaru"
+    },
+    "\n",
+    {
+     "type": "text_link",
+     "text": "Мы в MAX",
+     "href": "https://max.ru/ukr_2025_ru"
+    },
+    "  ",
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    "  ",
+    {
+     "type": "custom_emoji",
+     "text": "👍",
+     "document_id": ""
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "⚡️"
+    },
+    {
+     "type": "bold",
+     "text": " Теракт в испанском городе Овьедо"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nОдин полицейский погиб, еще один ранен в результате взрыва в одном из районов города.\n\nВзрывчатка находилась в рюкзаке, пишут местные СМИ.\n\n"
+    },
+    {
+     "type": "text_link",
+     "text": "Украина.ру ",
+     "href": "http://t.me/ukr_2025_ru"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    {
+     "type": "text_link",
+     "text": " ",
+     "href": "http://t.me/ukr_2025_ru"
+    },
+    {
+     "type": "text_link",
+     "text": "Аналитика",
+     "href": "https://t.me/exclusive_ukraina_ru"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    {
+     "type": "text_link",
+     "text": "Видео",
+     "href": "https://t.me/podcast_ukrainaru"
+    },
+    {
+     "type": "plain",
+     "text": "\n"
+    },
+    {
+     "type": "text_link",
+     "text": "Мы в MAX",
+     "href": "https://max.ru/ukr_2025_ru"
+    },
+    {
+     "type": "plain",
+     "text": "  "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🔄",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": "  "
+    },
+    {
+     "type": "custom_emoji",
+     "text": "👍",
+     "document_id": ""
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 45,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🌚"
+     }
+    ]
+  },
+  {
+   "id": 181141,
+   "type": "message",
+   "date": "2026-11-10T13:05:41",
+   "date_unixtime": "1794305141",
+   "edited": "2026-11-11T08:16:49",
+   "edited_unixtime": "1794374209",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181126,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 150341,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "На встрече представителей США, Украины и Европы в Абу-Даби обсуждались гарантии безопасности Киеву, сообщил Уиткофф.\n\n",
+    {
+     "type": "italic",
+     "text": "«Участники подчеркнули, что любые будущие договоренности должны уважать суверенитет, территориальную целостность и независимое принятие решений, а также предусматривать надежные гарантии безопасности для Украины»."
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "На встрече представителей США, Украины и Европы в Абу-Даби обсуждались гарантии безопасности Киеву, сообщил Уиткофф.\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "«Участники подчеркнули, что любые будущие договоренности должны уважать суверенитет, территориальную целостность и независимое принятие решений, а также предусматривать надежные гарантии безопасности для Украины»."
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 32,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 14,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤨"
+     }
+    ]
+  },
+  {
+   "id": 181142,
+   "type": "message",
+   "date": "2026-11-10T13:26:25",
+   "date_unixtime": "1794306385",
+   "edited": "2026-11-10T13:28:50",
+   "edited_unixtime": "1794306530",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Не стоит переоценивать факт присутствия европейцев в Абу-Даби, заявил замглавы МИД России Александр Грушко.\n\n",
+    {
+     "type": "italic",
+     "text": "«Мы прекрасно знаем, что и украинцы, и американцы 24/7 находятся в контакте с европейцами»"
+    },
+    ", — отметил дипломат.\n\nПо словам Грушко, европейцы «не первый раз сидят, находятся где-то за кулисами, дергают за ниточки, пытаются оказать давление на американских и украинских участников переговоров».\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Не стоит переоценивать факт присутствия европейцев в Абу-Даби, заявил замглавы МИД России Александр Грушко.\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "«Мы прекрасно знаем, что и украинцы, и американцы 24/7 находятся в контакте с европейцами»"
+    },
+    {
+     "type": "plain",
+     "text": ", — отметил дипломат.\n\nПо словам Грушко, европейцы «не первый раз сидят, находятся где-то за кулисами, дергают за ниточки, пытаются оказать давление на американских и украинских участников переговоров».\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "MAX",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 37,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181143,
+   "type": "message",
+   "date": "2026-11-10T13:42:17",
+   "date_unixtime": "1794307337",
+   "edited": "2026-11-10T13:44:10",
+   "edited_unixtime": "1794307450",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 137872,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "Чета Макронов подала в США новый иск о клевете против американской блогерши Кэндис Оуэнс, которую обвиняют в распространении информации о том, что первая леди Франции — трансгендер*, пишет Le Monde. \n\nКак отмечает газета, это уже второе разбирательство. Летом 2025 года супруги ",
+    {
+     "type": "text_link",
+     "text": "подали иск",
+     "href": "https://t.me/ntvnews/158809"
+    },
+    " в Делавэре, но затем суд постановил, что привлечь Оуэнс к личной ответственности нельзя из-за истечения срока давности. Дело могло продолжиться только против ее компаний. Новый иск адресован ей напрямую в штате Теннесси.\n\n«Макроны действительно подали против меня еще одну жалобу», — сообщила Оуэнс в соцсети X.\n\nВ новом иске утверждается, что Оуэнс «использовала ложную информацию, чтобы приобретать известность и зарабатывать деньги». Блогершу обвиняют в том, что после первого иска она «продолжила» и «приумножила свою ложь». Макроны обратились в американский суд, «чтобы восстановить истину, предотвратить новый ущерб и привлечь Оуэнс к ответственности».\n\nLe Monde напоминает, что сообщения о половой принадлежности Брижит Макрон регулярно всплывают в соцсетях с момента первого избрания ее мужа в 2017 году. Согласно этому утверждению, Брижит Макрон, урожденная Тронье, никогда не существовала, а ее брат Жан-Мишель взял это имя после смены пола.\n\nВ конце сентября ",
+    {
+     "type": "text_link",
+     "text": "умерла от рака",
+     "href": "https://t.me/ntvnews/178515"
+    },
+    " французская журналистка Наташа Рей, также называвшая жену Макрона мужчиной. Несмотря на то, что Рей выиграла суд по делу о клевете, она просила у России политическое убежище.\n\n",
+    {
+     "type": "italic",
+     "text": "*движение ЛГБТ признано экстремистским и запрещено в России"
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Чета Макронов подала в США новый иск о клевете против американской блогерши Кэндис Оуэнс, которую обвиняют в распространении информации о том, что первая леди Франции — трансгендер*, пишет Le Monde. \n\nКак отмечает газета, это уже второе разбирательство. Летом 2025 года супруги "
+    },
+    {
+     "type": "text_link",
+     "text": "подали иск",
+     "href": "https://t.me/ntvnews/158809"
+    },
+    {
+     "type": "plain",
+     "text": " в Делавэре, но затем суд постановил, что привлечь Оуэнс к личной ответственности нельзя из-за истечения срока давности. Дело могло продолжиться только против ее компаний. Новый иск адресован ей напрямую в штате Теннесси.\n\n«Макроны действительно подали против меня еще одну жалобу», — сообщила Оуэнс в соцсети X.\n\nВ новом иске утверждается, что Оуэнс «использовала ложную информацию, чтобы приобретать известность и зарабатывать деньги». Блогершу обвиняют в том, что после первого иска она «продолжила» и «приумножила свою ложь». Макроны обратились в американский суд, «чтобы восстановить истину, предотвратить новый ущерб и привлечь Оуэнс к ответственности».\n\nLe Monde напоминает, что сообщения о половой принадлежности Брижит Макрон регулярно всплывают в соцсетях с момента первого избрания ее мужа в 2017 году. Согласно этому утверждению, Брижит Макрон, урожденная Тронье, никогда не существовала, а ее брат Жан-Мишель взял это имя после смены пола.\n\nВ конце сентября "
+    },
+    {
+     "type": "text_link",
+     "text": "умерла от рака",
+     "href": "https://t.me/ntvnews/178515"
+    },
+    {
+     "type": "plain",
+     "text": " французская журналистка Наташа Рей, также называвшая жену Макрона мужчиной. Несмотря на то, что Рей выиграла суд по делу о клевете, она просила у России политическое убежище.\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "*движение ЛГБТ признано экстремистским и запрещено в России"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 52,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181144,
+   "type": "message",
+   "date": "2026-11-10T14:07:32",
+   "date_unixtime": "1794308852",
+   "edited": "2026-11-10T14:07:52",
+   "edited_unixtime": "1794308872",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "forwarded_from": "ТВ Центр | ТВЦ",
+   "forwarded_from_id": "channel1268809151",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "протмв.mp4",
+   "file_size": 7328354,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 13945,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 30,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Урсуле фон дер Ляйен не рады в Болгарии: из-за её приезда десятки людей вышли на протесты"
+    },
+    "\n\nМитингующие встречали главу ЕК с плакатами «Тюрьма для Урсулы», «Мы хотим работать, а не воевать», «НАТО, отправляйтесь домой». \n\nПротесты контролировали полицейские: сотрудники оградили дорогу и не давали толпе выйти к кортежу.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟥",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Не грузятся фото и видео? Читайте ТВЦ в МАКС",
+     "href": "https://bit.ly/4dwprFI"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Урсуле фон дер Ляйен не рады в Болгарии: из-за её приезда десятки людей вышли на протесты"
+    },
+    {
+     "type": "plain",
+     "text": "\n\nМитингующие встречали главу ЕК с плакатами «Тюрьма для Урсулы», «Мы хотим работать, а не воевать», «НАТО, отправляйтесь домой». \n\nПротесты контролировали полицейские: сотрудники оградили дорогу и не давали толпе выйти к кортежу.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟥",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Не грузятся фото и видео? Читайте ТВЦ в МАКС",
+     "href": "https://bit.ly/4dwprFI"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 81,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🗿"
+     }
+    ]
+  },
+  {
+   "id": 181145,
+   "type": "message",
+   "date": "2026-11-10T14:20:23",
+   "date_unixtime": "1794309623",
+   "edited": "2026-11-10T14:21:50",
+   "edited_unixtime": "1794309710",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 117443,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    "Страны ОДКБ завтра рассмотрят вопрос о лишении Армении права голоса в организации, заявил глава МИД РФ Лавров. Причина — Ереван больше двух лет не платит взносы.\n\nЛавров подчеркнул, что даже если ОДКБ лишит Армению права голоса, остальные права за республикой сохранятся, в том числе право на обеспечение коллективной безопасности.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Страны ОДКБ завтра рассмотрят вопрос о лишении Армении права голоса в организации, заявил глава МИД РФ Лавров. Причина — Ереван больше двух лет не платит взносы.\n\nЛавров подчеркнул, что даже если ОДКБ лишит Армению права голоса, остальные права за республикой сохранятся, в том числе право на обеспечение коллективной безопасности.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 75,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 181146,
+   "type": "message",
+   "date": "2026-11-10T14:32:01",
+   "date_unixtime": "1794310321",
+   "edited": "2026-11-10T14:32:08",
+   "edited_unixtime": "1794310328",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Полетевшие в Абу-Даби европейцы «в гостинице посидят», заявил Лавров.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Полетевшие в Абу-Даби европейцы «в гостинице посидят», заявил Лавров.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 94,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 18,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🗿"
+     }
+    ]
+  },
+  {
+   "id": 181147,
+   "type": "message",
+   "date": "2026-11-10T14:42:33",
+   "date_unixtime": "1794310953",
+   "edited": "2026-11-10T14:43:22",
+   "edited_unixtime": "1794311002",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Пять человек погибли, еще четверо получили ранения из-за новых вражеских ударов по территории ЛНР, сообщил глава республики Пасечник.\n\nЗа сутки под огнем ВСУ оказались 11 муниципалитетов ЛНР. Были атакованы жилые дома, гражданские автомобили, объекты инфраструктуры.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Пять человек погибли, еще четверо получили ранения из-за новых вражеских ударов по территории ЛНР, сообщил глава республики Пасечник.\n\nЗа сутки под огнем ВСУ оказались 11 муниципалитетов ЛНР. Были атакованы жилые дома, гражданские автомобили, объекты инфраструктуры.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 65,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 181148,
+   "type": "message",
+   "date": "2026-11-10T15:09:58",
+   "date_unixtime": "1794312598",
+   "edited": "2026-11-10T15:11:18",
+   "edited_unixtime": "1794312678",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    {
+     "type": "text_link",
+     "text": "Мария Захарова",
+     "href": "https://t.me/MariaVladimirovnaZakharova"
+    },
+    " назвала присутствие европейцев в Абу-Даби «промоакцией» и попыткой оказать информационную поддержку Киеву. \n\nПо ее словам, никто не понимает, что они будут там делать, участие европейцев в переговорах не предусмотрено.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "text_link",
+     "text": "Мария Захарова",
+     "href": "https://t.me/MariaVladimirovnaZakharova"
+    },
+    {
+     "type": "plain",
+     "text": " назвала присутствие европейцев в Абу-Даби «промоакцией» и попыткой оказать информационную поддержку Киеву. \n\nПо ее словам, никто не понимает, что они будут там делать, участие европейцев в переговорах не предусмотрено.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 41,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 17,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181149,
+   "type": "message",
+   "date": "2026-11-10T15:21:26",
+   "date_unixtime": "1794313286",
+   "edited": "2026-11-10T15:21:54",
+   "edited_unixtime": "1794313314",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Представители России и Украины на переговорах в Абу-Даби общались на русском языке, сообщил источник РИА Новости в переговорной группе.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Представители России и Украины на переговорах в Абу-Даби общались на русском языке, сообщил источник РИА Новости в переговорной группе.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 69,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "🙏"
+     }
+    ]
+  },
+  {
+   "id": 181150,
+   "type": "message",
+   "date": "2026-11-10T15:37:45",
+   "date_unixtime": "1794314265",
+   "edited": "2026-11-10T15:38:01",
+   "edited_unixtime": "1794314281",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 210924,
+   "width": 1280,
+   "height": 971,
+   "text": [
+    "Два года рабства и сутки перехода по непролазным джунглям: россиянину удалось сбежать из мошеннического скам-центра в Мьянме.\n\nПомогла криминальная разборка. В один из дней на здание, которое охраняли вооруженные люди, напали конкуренты. Завязалась ожесточенная перестрелка. По словам спасшегося россиянина, бой шел с применением стрелкового оружия, гранатометов и дронов-камикадзе. По любой движущейся цели работали снайперы. \n\nВоспользовавшись суматохой, группа людей смогла сбежать из плена, укрывшись в джунглях. Но за беглецами увязалась погоня. Россиянин рассказал, что многие при переходе погибли, но ему и еще нескольким людям удалось пересечь границу Мьянмы и Таиланда. \n\nНаш соотечественник сообщил, что его обманом перевезли через границу, где отобрали все документы, телефон и ноутбук. В скам-центре его заставляли записывать голосовые сообщения для хищения криптовалюты у жителей США и Мексики. Другие пленники в различных соцсетях и приложениях для знакомств заводили романтические переписки с потенциальными жертвами, после чего обманным путем выводили деньги с их счетов. \n\nСейчас россиянина передали сотрудникам нашего посольства в Таиланде. В ближайшее время мужчина вернется домой.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Два года рабства и сутки перехода по непролазным джунглям: россиянину удалось сбежать из мошеннического скам-центра в Мьянме.\n\nПомогла криминальная разборка. В один из дней на здание, которое охраняли вооруженные люди, напали конкуренты. Завязалась ожесточенная перестрелка. По словам спасшегося россиянина, бой шел с применением стрелкового оружия, гранатометов и дронов-камикадзе. По любой движущейся цели работали снайперы. \n\nВоспользовавшись суматохой, группа людей смогла сбежать из плена, укрывшись в джунглях. Но за беглецами увязалась погоня. Россиянин рассказал, что многие при переходе погибли, но ему и еще нескольким людям удалось пересечь границу Мьянмы и Таиланда. \n\nНаш соотечественник сообщил, что его обманом перевезли через границу, где отобрали все документы, телефон и ноутбук. В скам-центре его заставляли записывать голосовые сообщения для хищения криптовалюты у жителей США и Мексики. Другие пленники в различных соцсетях и приложениях для знакомств заводили романтические переписки с потенциальными жертвами, после чего обманным путем выводили деньги с их счетов. \n\nСейчас россиянина передали сотрудникам нашего посольства в Таиланде. В ближайшее время мужчина вернется домой.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 55,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 18,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏"
+     }
+    ]
+  },
+  {
+   "id": 181151,
+   "type": "message",
+   "date": "2026-11-10T15:37:45",
+   "date_unixtime": "1794314265",
+   "edited": "2026-11-10T15:37:49",
+   "edited_unixtime": "1794314269",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 104208,
+   "width": 1004,
+   "height": 850,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 181152,
+   "type": "message",
+   "date": "2026-11-10T15:47:17",
+   "date_unixtime": "1794314837",
+   "edited": "2026-11-10T15:47:48",
+   "edited_unixtime": "1794314868",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "❗️️️️️️️Трехсторонние переговоры в Абу-Даби на сегодня завершены, они продлились почти пять часов, сообщают СМИ.\n\nДиалог должен продолжиться завтра.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "❗️️️️️️️Трехсторонние переговоры в Абу-Даби на сегодня завершены, они продлились почти пять часов, сообщают СМИ.\n\nДиалог должен продолжиться завтра.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 42,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "🗿"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181153,
+   "type": "message",
+   "date": "2026-11-10T15:51:27",
+   "date_unixtime": "1794315087",
+   "edited": "2026-11-10T15:52:49",
+   "edited_unixtime": "1794315169",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_forma_hqcgFVggVviMh7v1d2_lo.mp4",
+   "file_size": 7029322,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12359,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 69,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Переговорщики Киева получили от Зеленского мандат на обсуждение «всех тем», связанных с завершением конфликта, заявил глава украинской делегации Умеров.\n\nПри этом ранее журналисты Би-би-си сообщили, что украинская команда приехала в Абу-Даби с гораздо более гибкой позицией по вопросу территории. Именно территориальную проблему недавно затрагивал и Трамп, заявивший, что Украина после завершения конфликта «примет иную форму». \n\nКак уточняет журналист Economist, Вашингтон хочет изменить территориальные границы Донбасса, закрепив за этим географическим наименованием уже освобожденные Россией территории, а часть, которую пока еще удерживает Украина, оставить Киеву. Однако официального подтверждения этому нет.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Переговорщики Киева получили от Зеленского мандат на обсуждение «всех тем», связанных с завершением конфликта, заявил глава украинской делегации Умеров.\n\nПри этом ранее журналисты Би-би-си сообщили, что украинская команда приехала в Абу-Даби с гораздо более гибкой позицией по вопросу территории. Именно территориальную проблему недавно затрагивал и Трамп, заявивший, что Украина после завершения конфликта «примет иную форму». \n\nКак уточняет журналист Economist, Вашингтон хочет изменить территориальные границы Донбасса, закрепив за этим географическим наименованием уже освобожденные Россией территории, а часть, которую пока еще удерживает Украина, оставить Киеву. Однако официального подтверждения этому нет.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 181154,
+   "type": "message",
+   "date": "2026-11-10T16:16:25",
+   "date_unixtime": "1794316585",
+   "edited": "2026-11-10T16:18:36",
+   "edited_unixtime": "1794316716",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_peregovory_norkin_hq5zpGTdnW4d1NrPve_lo (1).mp4",
+   "file_size": 32168790,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 21022,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 322,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Американский телеканал PBS еще до начала переговоров в Абу-Даби заявил, что знает основные параграфы мирного плана по Украине. Якобы Россия готова завершить конфликт по текущей линии фронта, а также не против размещения иностранного военного контингента на Украине. Единственное условие — НАТО выведет всю военную инфраструктуру из Прибалтики и Скандинавии. \n\nНо если гипотетически данное соглашение может обсуждаться на трехсторонних переговорах, то этот план упирается в давнюю проблему — недоверие между Москвой и Западом.\n\nВспоминаем, как наши западные «партнеры» десятилетиями говорили одно, а делали абсолютно другое.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Американский телеканал PBS еще до начала переговоров в Абу-Даби заявил, что знает основные параграфы мирного плана по Украине. Якобы Россия готова завершить конфликт по текущей линии фронта, а также не против размещения иностранного военного контингента на Украине. Единственное условие — НАТО выведет всю военную инфраструктуру из Прибалтики и Скандинавии. \n\nНо если гипотетически данное соглашение может обсуждаться на трехсторонних переговорах, то этот план упирается в давнюю проблему — недоверие между Москвой и Западом.\n\nВспоминаем, как наши западные «партнеры» десятилетиями говорили одно, а делали абсолютно другое.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 32,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181155,
+   "type": "message",
+   "date": "2026-11-10T16:25:05",
+   "date_unixtime": "1794317105",
+   "edited": "2026-11-10T16:25:22",
+   "edited_unixtime": "1794317122",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Из-за удара дрона ВСУ погиб глава крупнейшего животноводческого комплекса в Херсонской области, сообщил Сальдо.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Из-за удара дрона ВСУ погиб глава крупнейшего животноводческого комплекса в Херсонской области, сообщил Сальдо.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 74,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "😢"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😁"
+     }
+    ]
+  },
+  {
+   "id": 181156,
+   "type": "message",
+   "date": "2026-11-10T16:48:38",
+   "date_unixtime": "1794318518",
+   "edited": "2026-11-10T16:49:11",
+   "edited_unixtime": "1794318551",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 35182,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "В рассерженных толпах на протестах в Европе все чаще появляются красные флаги с серпом и молотом, а школьники агитируют вступать в коммунистическое движение. Сегодня по ЕС свободно гуляет призрак СССР, который из «империи зла» превратился в идеал государства.\n\nЗападные зумеры снимают ролики для соцсетей под музыку советского гимна и коллекционируют всевозможные артефакты эпохи — значки с молодым Володей Ульяновым, авоськи, шапки-петушки, советскую школьную форму. Гимн СССР разрывает чарты западных соцсетей.\n\nСлово «коммунист», которым пугали их родителей, стало трендом для детей на Западе. Красная угроза для капиталистов пришла откуда не ждали — из TikTok. Такой интерес к социал-коммунистическим идеям Ленину даже и не снился. По всей Европе участники митингов обещают бороться за советскую и рабочую демократию, раздают листовки, призывают противостоять капитализму и вступать в компартию. \n\nАкции европейской молодежи превратились в большую протестную волну. И не исключено, что завтра она может превратиться в революционное цунами. Подробности — на ",
+    {
+     "type": "text_link",
+     "text": "нашем сайте",
+     "href": "https://www.ntv.ru/video/2635969"
+    },
+    ".\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В рассерженных толпах на протестах в Европе все чаще появляются красные флаги с серпом и молотом, а школьники агитируют вступать в коммунистическое движение. Сегодня по ЕС свободно гуляет призрак СССР, который из «империи зла» превратился в идеал государства.\n\nЗападные зумеры снимают ролики для соцсетей под музыку советского гимна и коллекционируют всевозможные артефакты эпохи — значки с молодым Володей Ульяновым, авоськи, шапки-петушки, советскую школьную форму. Гимн СССР разрывает чарты западных соцсетей.\n\nСлово «коммунист», которым пугали их родителей, стало трендом для детей на Западе. Красная угроза для капиталистов пришла откуда не ждали — из TikTok. Такой интерес к социал-коммунистическим идеям Ленину даже и не снился. По всей Европе участники митингов обещают бороться за советскую и рабочую демократию, раздают листовки, призывают противостоять капитализму и вступать в компартию. \n\nАкции европейской молодежи превратились в большую протестную волну. И не исключено, что завтра она может превратиться в революционное цунами. Подробности — на "
+    },
+    {
+     "type": "text_link",
+     "text": "нашем сайте",
+     "href": "https://www.ntv.ru/video/2635969"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 47,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 39,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🗿"
+     }
+    ]
+  },
+  {
+   "id": 181157,
+   "type": "message",
+   "date": "2026-11-10T17:09:10",
+   "date_unixtime": "1794319750",
+   "edited": "2026-11-10T17:10:27",
+   "edited_unixtime": "1794319827",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181154,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_naumov_hqW0U0Qw3bIqTR9Uz3_lo.mp4",
+   "file_size": 34431396,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9366,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 345,
+   "width": 640,
+   "height": 360,
+   "text": [
+    {
+     "type": "italic",
+     "text": "«Как собаку дрессируют? Если она кусает руку, то ее бьют по носу. И так каждый раз. Со временем она понимает, что руку кусать не обязательно, чтобы взаимодействовать нормально». "
+    },
+    "\n\nПолитолог ",
+    {
+     "type": "text_link",
+     "text": "Алексей Наумов",
+     "href": "https://t.me/vneshpol"
+    },
+    " считает, что Запад так хорошо получил от РФ, что вряд ли осмелится обманывать еще раз. \n\nЭксперт призвал перестать обожествлять «какие-то подписанные бумажки», а любой договор подкреплять силой. \n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "italic",
+     "text": "«Как собаку дрессируют? Если она кусает руку, то ее бьют по носу. И так каждый раз. Со временем она понимает, что руку кусать не обязательно, чтобы взаимодействовать нормально». "
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПолитолог "
+    },
+    {
+     "type": "text_link",
+     "text": "Алексей Наумов",
+     "href": "https://t.me/vneshpol"
+    },
+    {
+     "type": "plain",
+     "text": " считает, что Запад так хорошо получил от РФ, что вряд ли осмелится обманывать еще раз. \n\nЭксперт призвал перестать обожествлять «какие-то подписанные бумажки», а любой договор подкреплять силой. \n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 33,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 181158,
+   "type": "message",
+   "date": "2026-11-10T17:11:09",
+   "date_unixtime": "1794319869",
+   "edited": "2026-11-10T17:11:27",
+   "edited_unixtime": "1794319887",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 122528,
+   "width": 2072,
+   "height": 1176,
+   "text": [
+    "Госсекретарь США Рубио назвал сегодняшние переговоры в Абу-Даби продуктивными и отметил, что многое еще предстоит сделать.\n\nТакже он заявил, что Трамп выступает за проведение трехсторонней встречи с лидерами России и Китая на полях саммита АТЭС. Подготовка идет.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Госсекретарь США Рубио назвал сегодняшние переговоры в Абу-Даби продуктивными и отметил, что многое еще предстоит сделать.\n\nТакже он заявил, что Трамп выступает за проведение трехсторонней встречи с лидерами России и Китая на полях саммита АТЭС. Подготовка идет.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 31,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤨"
+     }
+    ]
+  },
+  {
+   "id": 181159,
+   "type": "message",
+   "date": "2026-11-10T17:29:24",
+   "date_unixtime": "1794320964",
+   "edited": "2026-11-10T17:29:33",
+   "edited_unixtime": "1794320973",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "ВС РФ ударили по двум электроподстанциям в Черниговской области, которые обеспечивали работу предприятий военной промышленности Украины, сообщает Минобороны.\n\nКроме этого, войска поразили логистический центр в Кировограде (Кропивницком) и сухогруз с вооружением для ВСУ в акватории Чёрного моря юго-западнее Одессы.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "ВС РФ ударили по двум электроподстанциям в Черниговской области, которые обеспечивали работу предприятий военной промышленности Украины, сообщает Минобороны.\n\nКроме этого, войска поразили логистический центр в Кировограде (Кропивницком) и сухогруз с вооружением для ВСУ в акватории Чёрного моря юго-западнее Одессы.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 42,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤬"
+     }
+    ]
+  },
+  {
+   "id": 181160,
+   "type": "message",
+   "date": "2026-11-10T17:33:00",
+   "date_unixtime": "1794321180",
+   "edited": "2026-11-10T17:36:59",
+   "edited_unixtime": "1794321419",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_vesna27_norkin_hqqlw5fFk8W4P9elzF_lo.mp4",
+   "file_size": 23139008,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 19424,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 230,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Весна 2027 года будоражит умы западных политиков. Президент Литвы, например, считает, что Москва не будет вести текущие переговоры всерьез, а намерена добивать украинскую энергетику, замораживать страну и диктовать свои условия Киеву.\n\nО нелегких зимних месяцах говорит и Зеленский. Он жалуется на разгром энергетики, отсутствие ПВО и нехватку денег. В США также полагают, что предстоящий холодный период может стать критическим для Украины. По данным Американского института изучения войны, к весне Кремль рассчитывает принудить Украину к капитуляции, заключив мирное соглашение на максимально выгодных для себя условиях при еще действующей администрации Трампа.\n\nЗападная пресса пишет, что в сделку раньше весны 2027-го не верит и глава Госдепа США.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Весна 2027 года будоражит умы западных политиков. Президент Литвы, например, считает, что Москва не будет вести текущие переговоры всерьез, а намерена добивать украинскую энергетику, замораживать страну и диктовать свои условия Киеву.\n\nО нелегких зимних месяцах говорит и Зеленский. Он жалуется на разгром энергетики, отсутствие ПВО и нехватку денег. В США также полагают, что предстоящий холодный период может стать критическим для Украины. По данным Американского института изучения войны, к весне Кремль рассчитывает принудить Украину к капитуляции, заключив мирное соглашение на максимально выгодных для себя условиях при еще действующей администрации Трампа.\n\nЗападная пресса пишет, что в сделку раньше весны 2027-го не верит и глава Госдепа США.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 18,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181161,
+   "type": "message",
+   "date": "2026-11-10T17:40:09",
+   "date_unixtime": "1794321609",
+   "edited": "2026-11-10T17:41:33",
+   "edited_unixtime": "1794321693",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181160,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_mirzayan_hqh3zNCS302mhA96Rc_lo.mp4",
+   "file_size": 19557265,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 9640,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 194,
+   "width": 640,
+   "height": 360,
+   "text": [
+    {
+     "type": "italic",
+     "text": "«Достижение мира к марту 2027 года — практически невозможно»."
+    },
+    "\n\nПолитолог ",
+    {
+     "type": "text_link",
+     "text": "Геворг Мирзаян",
+     "href": "https://t.me/gevorgmirzaian"
+    },
+    " уверен, что на нынешних переговорах в Абу-Даби стороны не придут ни к какому соглашению.\n\nЭксперт считает, что Киев будет уговаривать Москву хоть на частичное прекращение огня, лишь бы не зимовать с холодными батареями во тьме.\n\nА потом сыграет фактор надежды: если украинская сторона переживет эту зиму, то у нее появится вдохновение сопротивляться дальше.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "italic",
+     "text": "«Достижение мира к марту 2027 года — практически невозможно»."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПолитолог "
+    },
+    {
+     "type": "text_link",
+     "text": "Геворг Мирзаян",
+     "href": "https://t.me/gevorgmirzaian"
+    },
+    {
+     "type": "plain",
+     "text": " уверен, что на нынешних переговорах в Абу-Даби стороны не придут ни к какому соглашению.\n\nЭксперт считает, что Киев будет уговаривать Москву хоть на частичное прекращение огня, лишь бы не зимовать с холодными батареями во тьме.\n\nА потом сыграет фактор надежды: если украинская сторона переживет эту зиму, то у нее появится вдохновение сопротивляться дальше.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 52,
+      "emoji": "💯"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤬"
+     }
+    ]
+  },
+  {
+   "id": 181162,
+   "type": "message",
+   "date": "2026-11-10T17:45:28",
+   "date_unixtime": "1794321928",
+   "edited": "2026-11-10T17:50:25",
+   "edited_unixtime": "1794322225",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_morskoy_aliyans_hqCHVw0qCUUeQEzFPU_lo.mp4",
+   "file_size": 6498335,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 16682,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 64,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Британский министр обороны Стритинг внезапно заговорил о необходимости наладить прямые военные контакты с Россией. Одновременно с этим Лондон объявил о создании нового антироссийского морского альянса.\n\nПо информации газеты Financial Times, вместе с еще девятью странами Северной Европы британцы собираются бороться против российских подлодок, которые якобы устраивают диверсии где-то в водах Арктики.\n\nДокумент о создании альянса подпишут на борту флагманского британского авианосца «Принц Уэльский». Его экипаж накануне впервые перевооружился и загрузил боеприпасы на территории другого государства, это была одна из гаваней Норвегии. При этом подобное сотрудничество, как говорят, — это только первый шаг. Далее планируются некие совместные операции по сдерживанию России.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Британский министр обороны Стритинг внезапно заговорил о необходимости наладить прямые военные контакты с Россией. Одновременно с этим Лондон объявил о создании нового антироссийского морского альянса.\n\nПо информации газеты Financial Times, вместе с еще девятью странами Северной Европы британцы собираются бороться против российских подлодок, которые якобы устраивают диверсии где-то в водах Арктики.\n\nДокумент о создании альянса подпишут на борту флагманского британского авианосца «Принц Уэльский». Его экипаж накануне впервые перевооружился и загрузил боеприпасы на территории другого государства, это была одна из гаваней Норвегии. При этом подобное сотрудничество, как говорят, — это только первый шаг. Далее планируются некие совместные операции по сдерживанию России.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 33,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "🤨"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     }
+    ]
+  },
+  {
+   "id": 181163,
+   "type": "message",
+   "date": "2026-11-10T17:54:16",
+   "date_unixtime": "1794322456",
+   "edited": "2026-11-10T18:01:03",
+   "edited_unixtime": "1794322863",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 52269,
+   "width": 1024,
+   "height": 512,
+   "text": [
+    {
+     "type": "bold",
+     "text": "Коротко "
+    },
+    {
+     "type": "text_link",
+     "text": "о событиях",
+     "href": "https://www.ntv.ru/video/2636963"
+    },
+    {
+     "type": "bold",
+     "text": ", которые вы могли пропустить:\n"
+    },
+    "\n▪️В Абу-Даби ",
+    {
+     "type": "text_link",
+     "text": "завершился первый день",
+     "href": "https://www.ntv.ru/video/2636963?ts=3"
+    },
+    " переговоров по Украине\n\n▪️Мишустин: в регионах ",
+    {
+     "type": "text_link",
+     "text": "запустят серийное производство",
+     "href": "https://www.ntv.ru/video/2636963?ts=27"
+    },
+    " космических спутников\n\n▪️Трудовые мигранты с 2027 года ",
+    {
+     "type": "text_link",
+     "text": "будут платить налог",
+     "href": "https://www.ntv.ru/video/2636963?ts=45"
+    },
+    " за неработающих членов семьи\n\n▪️В Перу",
+    {
+     "type": "text_link",
+     "text": " открыли",
+     "href": "https://www.ntv.ru/video/2636963?ts=60"
+    },
+    " самую большую в мире статую папы римского\n\n▪️Массовое ДТП в Болгарии: ",
+    {
+     "type": "text_link",
+     "text": "столкнулись",
+     "href": "https://www.ntv.ru/video/2636963?ts=79"
+    },
+    " более 50 машин, 11 человек погибли\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "bold",
+     "text": "Коротко "
+    },
+    {
+     "type": "text_link",
+     "text": "о событиях",
+     "href": "https://www.ntv.ru/video/2636963"
+    },
+    {
+     "type": "bold",
+     "text": ", которые вы могли пропустить:\n"
+    },
+    {
+     "type": "plain",
+     "text": "\n▪️В Абу-Даби "
+    },
+    {
+     "type": "text_link",
+     "text": "завершился первый день",
+     "href": "https://www.ntv.ru/video/2636963?ts=3"
+    },
+    {
+     "type": "plain",
+     "text": " переговоров по Украине\n\n▪️Мишустин: в регионах "
+    },
+    {
+     "type": "text_link",
+     "text": "запустят серийное производство",
+     "href": "https://www.ntv.ru/video/2636963?ts=27"
+    },
+    {
+     "type": "plain",
+     "text": " космических спутников\n\n▪️Трудовые мигранты с 2027 года "
+    },
+    {
+     "type": "text_link",
+     "text": "будут платить налог",
+     "href": "https://www.ntv.ru/video/2636963?ts=45"
+    },
+    {
+     "type": "plain",
+     "text": " за неработающих членов семьи\n\n▪️В Перу"
+    },
+    {
+     "type": "text_link",
+     "text": " открыли",
+     "href": "https://www.ntv.ru/video/2636963?ts=60"
+    },
+    {
+     "type": "plain",
+     "text": " самую большую в мире статую папы римского\n\n▪️Массовое ДТП в Болгарии: "
+    },
+    {
+     "type": "text_link",
+     "text": "столкнулись",
+     "href": "https://www.ntv.ru/video/2636963?ts=79"
+    },
+    {
+     "type": "plain",
+     "text": " более 50 машин, 11 человек погибли\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 12,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤔"
+     }
+    ]
+  },
+  {
+   "id": 181164,
+   "type": "message",
+   "date": "2026-11-10T18:15:08",
+   "date_unixtime": "1794323708",
+   "edited": "2026-11-10T18:19:18",
+   "edited_unixtime": "1794323958",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_es_trushkin_hqEeFs5f2MU7gql2kK_lo.mp4",
+   "file_size": 28937856,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 12847,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 291,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "В Европе изучают два сценария неизбежного сокращения помощи Украине, пишет западная пресса. Текущий семилетний бюджет Евросоюза, благодаря которому Украина получает финансирование, вот-вот закончится, а вместе с ним будут исчерпаны и старые программы помощи.\n\nВ конце ноября лидеры ЕС собираются на решающий саммит, чтобы сверстать новый финансовый план до 2034 года, но все очень нервничают. Канцлер ФРГ Мерц и вовсе пригрозил заблокировать принятие бюджета на следующую семилетку, если каждая страна ЕС не согласится отдавать деньги Киеву.\n\nВ 2027-м Украине потребуется минимум 70 млрд евро. ЕС пообещал выделить 45 млрд евро, но Financial Times напоминает, что Венгрия, Словакия, Болгария и Чехия против взносов. К тому же план Брюсселя собрать хотя бы 45 млрд евро на будущий год тоже разваливается, поэтому ЕС рассчитывает на вливания из Канады, Японии и Британии.\n\nТеперь в СМИ рассматривают негативные для Украины сценарии. Первый: помощь режут вдвое, ЕС сокращает транш на 2027 год с 45 до 22 млрд евро, Киев замораживает закупки оружия, а Россия неизбежно наступает. Второй: помощь прекращают полностью. И хотя в таком случае Украина мгновенно не обанкротится, она включит печатный станок, что уничтожит гривну. Финал для фронта будет тот же.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В Европе изучают два сценария неизбежного сокращения помощи Украине, пишет западная пресса. Текущий семилетний бюджет Евросоюза, благодаря которому Украина получает финансирование, вот-вот закончится, а вместе с ним будут исчерпаны и старые программы помощи.\n\nВ конце ноября лидеры ЕС собираются на решающий саммит, чтобы сверстать новый финансовый план до 2034 года, но все очень нервничают. Канцлер ФРГ Мерц и вовсе пригрозил заблокировать принятие бюджета на следующую семилетку, если каждая страна ЕС не согласится отдавать деньги Киеву.\n\nВ 2027-м Украине потребуется минимум 70 млрд евро. ЕС пообещал выделить 45 млрд евро, но Financial Times напоминает, что Венгрия, Словакия, Болгария и Чехия против взносов. К тому же план Брюсселя собрать хотя бы 45 млрд евро на будущий год тоже разваливается, поэтому ЕС рассчитывает на вливания из Канады, Японии и Британии.\n\nТеперь в СМИ рассматривают негативные для Украины сценарии. Первый: помощь режут вдвое, ЕС сокращает транш на 2027 год с 45 до 22 млрд евро, Киев замораживает закупки оружия, а Россия неизбежно наступает. Второй: помощь прекращают полностью. И хотя в таком случае Украина мгновенно не обанкротится, она включит печатный станок, что уничтожит гривну. Финал для фронта будет тот же.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 38,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 13,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👍"
+     }
+    ]
+  },
+  {
+   "id": 181165,
+   "type": "message",
+   "date": "2026-11-10T18:46:23",
+   "date_unixtime": "1794325583",
+   "edited": "2026-11-10T18:46:35",
+   "edited_unixtime": "1794325595",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 121367,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    "Иран открыл новый подземный ракетный город для Корпуса стражей исламской революции, сообщило агентство Mehr.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Иран открыл новый подземный ракетный город для Корпуса стражей исламской революции, сообщило агентство Mehr.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 48,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 33,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 21,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 7,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🫡"
+     }
+    ]
+  },
+  {
+   "id": 181166,
+   "type": "message",
+   "date": "2026-11-10T18:46:23",
+   "date_unixtime": "1794325583",
+   "edited": "2026-11-10T18:46:28",
+   "edited_unixtime": "1794325588",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 120952,
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 181167,
+   "type": "message",
+   "date": "2026-11-10T18:46:23",
+   "date_unixtime": "1794325583",
+   "edited": "2026-11-10T18:46:28",
+   "edited_unixtime": "1794325588",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 56912,
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 181168,
+   "type": "message",
+   "date": "2026-11-10T18:46:23",
+   "date_unixtime": "1794325583",
+   "edited": "2026-11-10T18:46:28",
+   "edited_unixtime": "1794325588",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 102812,
+   "width": 1280,
+   "height": 720,
+   "text": "",
+   "text_entities": []
+  },
+  {
+   "id": 181169,
+   "type": "message",
+   "date": "2026-11-10T19:04:11",
+   "date_unixtime": "1794326651",
+   "edited": "2026-11-10T19:06:19",
+   "edited_unixtime": "1794326779",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181164,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_pyatibratov_hqbr1Uner880uLCkOg_lo.mp4",
+   "file_size": 29107453,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 7632,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 290,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Германия заставит страны ЕС продолжать финансирование Украины, считает доцент Финансового университета Иван Пятибратов.\n\n",
+    {
+     "type": "italic",
+     "text": "«Европейский союз с экономической точки зрения без Германии очень мало что собой представляет. И если Мерц со своей стороны говорит: „Ребят, подписываем так — или никакого общеевропейского бюджета“, — они действительно об этом задумаются и, скорее всего, пойдут на поводу»."
+    },
+    "\n\nПо словам эксперта, ЕС отправит денег Украине меньше, чем хочется Киеву, но в достаточной мере для продолжения боевых действий.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Германия заставит страны ЕС продолжать финансирование Украины, считает доцент Финансового университета Иван Пятибратов.\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "«Европейский союз с экономической точки зрения без Германии очень мало что собой представляет. И если Мерц со своей стороны говорит: „Ребят, подписываем так — или никакого общеевропейского бюджета“, — они действительно об этом задумаются и, скорее всего, пойдут на поводу»."
+    },
+    {
+     "type": "plain",
+     "text": "\n\nПо словам эксперта, ЕС отправит денег Украине меньше, чем хочется Киеву, но в достаточной мере для продолжения боевых действий.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 28,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤬"
+     }
+    ]
+  },
+  {
+   "id": 181170,
+   "type": "message",
+   "date": "2026-11-10T19:14:27",
+   "date_unixtime": "1794327267",
+   "edited": "2026-11-10T19:15:33",
+   "edited_unixtime": "1794327333",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181112,
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 270775,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "Фицо ответил ",
+    {
+     "type": "text_link",
+     "text": "на угрозы",
+     "href": "https://t.me/ntvnews/181112"
+    },
+    " Мерца: Словакия не даст ни цента на кредит Украине.\n\n",
+    {
+     "type": "italic",
+     "text": "«Ни цента, что касается кредита или дара для Украины, я говорю о 70 миллиардах евро. Он говорит, что заблокирует бюджет? Но это могу сделать и я. Нас 27, и у каждого (в ЕС) есть право вето, я могу завтра сказать, что тоже не согласен с бюджетом»"
+    },
+    ", — заявил словацкий премьер.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Фицо ответил "
+    },
+    {
+     "type": "text_link",
+     "text": "на угрозы",
+     "href": "https://t.me/ntvnews/181112"
+    },
+    {
+     "type": "plain",
+     "text": " Мерца: Словакия не даст ни цента на кредит Украине.\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "«Ни цента, что касается кредита или дара для Украины, я говорю о 70 миллиардах евро. Он говорит, что заблокирует бюджет? Но это могу сделать и я. Нас 27, и у каждого (в ЕС) есть право вето, я могу завтра сказать, что тоже не согласен с бюджетом»"
+    },
+    {
+     "type": "plain",
+     "text": ", — заявил словацкий премьер.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 118,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 15,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 11,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 9,
+      "emoji": "🤝"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181171,
+   "type": "message",
+   "date": "2026-11-10T19:44:03",
+   "date_unixtime": "1794329043",
+   "edited": "2026-11-10T19:49:04",
+   "edited_unixtime": "1794329344",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 182467,
+   "width": 1920,
+   "height": 1080,
+   "text": [
+    "Чудеса украинской избирательности: мовный омбудсмен Ивановская, которая охотится за русскоязычными украинцами, никак не отреагировала на жалобу ",
+    {
+     "type": "text_link",
+     "text": "из-за фразы Зеленского",
+     "href": "https://t.me/ntvnews/180302"
+    },
+    " на русском.\n\nПо данным местных СМИ, ранее в офис Ивановской пожаловались по поводу использования Зеленским русского языка. Речь идет о выступлении главы киевского режима на американском телеканале ABC News. У Зеленского возникли сложности с переводом, и он на русском обратился к своим помощникам со словами: «Это то же самое?»\n\nНа Украине в 2019 году приняли закон «Об обеспечении функционирования украинского языка как государственного», и формально Зеленский его нарушил. В таких случаях предусмотрены штрафы.\n\nЧто любопытно, главу президентского офиса Буданова* в аналогичной ситуации не простили. Ему придется заплатить штраф за публичное использование русского языка ",
+    {
+     "type": "text_link",
+     "text": "у пыточной тюрьмы",
+     "href": "https://t.me/ntvnews/180987"
+    },
+    " под Киевом.\n\n",
+    {
+     "type": "italic",
+     "text": "*внесен в перечень террористов и экстремистов в РФ"
+    },
+    "\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Чудеса украинской избирательности: мовный омбудсмен Ивановская, которая охотится за русскоязычными украинцами, никак не отреагировала на жалобу "
+    },
+    {
+     "type": "text_link",
+     "text": "из-за фразы Зеленского",
+     "href": "https://t.me/ntvnews/180302"
+    },
+    {
+     "type": "plain",
+     "text": " на русском.\n\nПо данным местных СМИ, ранее в офис Ивановской пожаловались по поводу использования Зеленским русского языка. Речь идет о выступлении главы киевского режима на американском телеканале ABC News. У Зеленского возникли сложности с переводом, и он на русском обратился к своим помощникам со словами: «Это то же самое?»\n\nНа Украине в 2019 году приняли закон «Об обеспечении функционирования украинского языка как государственного», и формально Зеленский его нарушил. В таких случаях предусмотрены штрафы.\n\nЧто любопытно, главу президентского офиса Буданова* в аналогичной ситуации не простили. Ему придется заплатить штраф за публичное использование русского языка "
+    },
+    {
+     "type": "text_link",
+     "text": "у пыточной тюрьмы",
+     "href": "https://t.me/ntvnews/180987"
+    },
+    {
+     "type": "plain",
+     "text": " под Киевом.\n\n"
+    },
+    {
+     "type": "italic",
+     "text": "*внесен в перечень террористов и экстремистов в РФ"
+    },
+    {
+     "type": "plain",
+     "text": "\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 66,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "🤬"
+     }
+    ]
+  },
+  {
+   "id": 181172,
+   "type": "message",
+   "date": "2026-11-10T20:16:12",
+   "date_unixtime": "1794330972",
+   "edited": "2026-11-10T20:18:01",
+   "edited_unixtime": "1794331081",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "mv_holodilniki_ksir_hqan5ViKnPsGUOUuH9_lo.mp4",
+   "file_size": 6216217,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14591,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 61,
+   "width": 640,
+   "height": 360,
+   "text": [
+    "Франция обвинила Иран в кибератаке на свои магазинные холодильники. Париж считает, что за диверсией стоит командование хакеров КСИР, заказавшее операцию, и подразделение «Шахид Кавех», которое ее выполнило.\n\nВ ночь с 11 на 12 октября хакеры атаковали 700 холодильников по всей стране. Помимо супермаркетов, пострадали скотобойня, предприятия пищевой промышленности и гидроэлектростанции. Произошло как минимум 15 возгораний, были испорчены продукты.\n\nСпецслужбы Франции назвали это «атакой, беспрецедентной по масштабу и уровню агрессивности», а парижская прокуратура запросила международный ордер на арест руководителя киберсил КСИР и двух сотрудников «Шахид Кавех». \n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Франция обвинила Иран в кибератаке на свои магазинные холодильники. Париж считает, что за диверсией стоит командование хакеров КСИР, заказавшее операцию, и подразделение «Шахид Кавех», которое ее выполнило.\n\nВ ночь с 11 на 12 октября хакеры атаковали 700 холодильников по всей стране. Помимо супермаркетов, пострадали скотобойня, предприятия пищевой промышленности и гидроэлектростанции. Произошло как минимум 15 возгораний, были испорчены продукты.\n\nСпецслужбы Франции назвали это «атакой, беспрецедентной по масштабу и уровню агрессивности», а парижская прокуратура запросила международный ордер на арест руководителя киберсил КСИР и двух сотрудников «Шахид Кавех». \n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 72,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👏"
+     }
+    ]
+  },
+  {
+   "id": 181173,
+   "type": "message",
+   "date": "2026-11-10T20:39:27",
+   "date_unixtime": "1794332367",
+   "edited": "2026-11-10T20:40:02",
+   "edited_unixtime": "1794332402",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 115592,
+   "width": 1280,
+   "height": 857,
+   "text": [
+    "Путин проводит встречу с Лукашенко в Ново-Огарёво накануне саммита ОДКБ.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Путин проводит встречу с Лукашенко в Ново-Огарёво накануне саммита ОДКБ.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 66,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 16,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 4,
+      "emoji": "👎"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🔥"
+     }
+    ]
+  },
+  {
+   "id": 181174,
+   "type": "message",
+   "date": "2026-11-10T20:56:01",
+   "date_unixtime": "1794333361",
+   "edited": "2026-11-10T21:02:20",
+   "edited_unixtime": "1794333740",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "reply_to_message_id": 181173,
+   "file": "(File not included. Change data exporting settings to download.)",
+   "file_name": "встреча.mp4",
+   "file_size": 2074482,
+   "thumbnail": "(File not included. Change data exporting settings to download.)",
+   "thumbnail_file_size": 14572,
+   "media_type": "video_file",
+   "mime_type": "video/mp4",
+   "duration_seconds": 45,
+   "width": 852,
+   "height": 480,
+   "text": [
+    "Российский лидер поблагодарил белорусского коллегу за помощь в организации гуманитарных обменов в украинском конфликте. \n\nПутин отметил, что находится в постоянном контакте с президентом Белоруссии. Главы стран решают вопросы, связанные с инвестициями, с высокими технологиями. \n\nПрезидент РФ подчеркнул, что Россия и Белоруссия находятся на острие решения всех задач, которые не только в наших странах, но и во всем мире считаются приоритетными.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Российский лидер поблагодарил белорусского коллегу за помощь в организации гуманитарных обменов в украинском конфликте. \n\nПутин отметил, что находится в постоянном контакте с президентом Белоруссии. Главы стран решают вопросы, связанные с инвестициями, с высокими технологиями. \n\nПрезидент РФ подчеркнул, что Россия и Белоруссия находятся на острие решения всех задач, которые не только в наших странах, но и во всем мире считаются приоритетными.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 51,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 10,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "👎"
+     }
+    ]
+  },
+  {
+   "id": 181175,
+   "type": "message",
+   "date": "2026-11-10T21:30:18",
+   "date_unixtime": "1794335418",
+   "edited": "2026-11-10T21:31:07",
+   "edited_unixtime": "1794335467",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 89551,
+   "width": 1280,
+   "height": 720,
+   "text": [
+    "В Твери в одной девятиэтажке под управлением ТСЖ остановились лифты: закончился их предельный срок эксплуатации. Вот уже полтора года некоторые пенсионеры попросту не могут спуститься на прогулку, поскольку для них обратный подъем сродни восхождению на Эверест, а курьеры выше 5-го этажа доставлять покупки отказываются. \n\nЖильцы дома обратились к управе ТСЖ, но председатель предложил им взять кредит на 40 млн рублей, а потом выплачивать его десятилетиями. Однако позже выяснилось, что лифты и их установка стоят в два раза дешевле, а на счете капремонта дома как раз скопилось 22 млн. Жильцы сами нашли подрядчика, вписавшись в рамки накопленного бюджета, но в ТСЖ народные миллионы просто так отдавать не собираются, хотя закон полностью на стороне людей. \n\nСобственники провели общее собрание и все-таки добились права использовать накопленные деньги без согласия членов ТСЖ. Но среди них появился человек, который вообще живет в другом доме, при этом активно тормозит процесс выделения бюджета. Подробности — в ",
+    {
+     "type": "text_link",
+     "text": "видео на нашем сайте",
+     "href": "https://www.ntv.ru/video/2636228"
+    },
+    ".\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "В Твери в одной девятиэтажке под управлением ТСЖ остановились лифты: закончился их предельный срок эксплуатации. Вот уже полтора года некоторые пенсионеры попросту не могут спуститься на прогулку, поскольку для них обратный подъем сродни восхождению на Эверест, а курьеры выше 5-го этажа доставлять покупки отказываются. \n\nЖильцы дома обратились к управе ТСЖ, но председатель предложил им взять кредит на 40 млн рублей, а потом выплачивать его десятилетиями. Однако позже выяснилось, что лифты и их установка стоят в два раза дешевле, а на счете капремонта дома как раз скопилось 22 млн. Жильцы сами нашли подрядчика, вписавшись в рамки накопленного бюджета, но в ТСЖ народные миллионы просто так отдавать не собираются, хотя закон полностью на стороне людей. \n\nСобственники провели общее собрание и все-таки добились права использовать накопленные деньги без согласия членов ТСЖ. Но среди них появился человек, который вообще живет в другом доме, при этом активно тормозит процесс выделения бюджета. Подробности — в "
+    },
+    {
+     "type": "text_link",
+     "text": "видео на нашем сайте",
+     "href": "https://www.ntv.ru/video/2636228"
+    },
+    {
+     "type": "plain",
+     "text": ".\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 37,
+      "emoji": "🤬"
+     },
+     {
+      "type": "emoji",
+      "count": 18,
+      "emoji": "😁"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "😭"
+     }
+    ]
+  },
+  {
+   "id": 181176,
+   "type": "message",
+   "date": "2026-11-10T21:52:17",
+   "date_unixtime": "1794336737",
+   "edited": "2026-11-10T21:52:58",
+   "edited_unixtime": "1794336778",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "text": [
+    "Силы ПВО сбили и перехватили 52 украинских БПЛА над регионами России за 12 часов, сообщили в Минобороны.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "Силы ПВО сбили и перехватили 52 украинских БПЛА над регионами России за 12 часов, сообщили в Минобороны.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 24,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 8,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 6,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 2,
+      "emoji": "😎"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "👏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🙏"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🤝"
+     }
+    ]
+  },
+  {
+   "id": 181177,
+   "type": "message",
+   "date": "2026-11-10T22:00:01",
+   "date_unixtime": "1794337201",
+   "edited": "2026-11-10T22:00:56",
+   "edited_unixtime": "1794337256",
+   "from": "НТВ",
+   "from_id": "channel1054549314",
+   "photo": "(File not included. Change data exporting settings to download.)",
+   "photo_file_size": 98231,
+   "width": 1024,
+   "height": 576,
+   "text": [
+    "▪️В Абу-Даби ",
+    {
+     "type": "text_link",
+     "text": "стартовали",
+     "href": "https://www.ntv.ru/novosti/3021236"
+    },
+    " трехсторонние переговоры по Украине.\n\n▪️ВС РФ ",
+    {
+     "type": "text_link",
+     "text": "освободили",
+     "href": "https://www.ntv.ru/novosti/3021182"
+    },
+    " Никольское в Сумской области, а также ",
+    {
+     "type": "text_link",
+     "text": "ударили ",
+     "href": "https://www.ntv.ru/novosti/3021249"
+    },
+    "по украинским электроподстанциям.\n\n▪️ФСБ ",
+    {
+     "type": "text_link",
+     "text": "задержала",
+     "href": "https://www.ntv.ru/novosti/3021163"
+    },
+    " агента Киева, готовившего подрыв российского военнослужащего.\n\n",
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    " ",
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    " | ",
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "text_entities": [
+    {
+     "type": "plain",
+     "text": "▪️В Абу-Даби "
+    },
+    {
+     "type": "text_link",
+     "text": "стартовали",
+     "href": "https://www.ntv.ru/novosti/3021236"
+    },
+    {
+     "type": "plain",
+     "text": " трехсторонние переговоры по Украине.\n\n▪️ВС РФ "
+    },
+    {
+     "type": "text_link",
+     "text": "освободили",
+     "href": "https://www.ntv.ru/novosti/3021182"
+    },
+    {
+     "type": "plain",
+     "text": " Никольское в Сумской области, а также "
+    },
+    {
+     "type": "text_link",
+     "text": "ударили ",
+     "href": "https://www.ntv.ru/novosti/3021249"
+    },
+    {
+     "type": "plain",
+     "text": "по украинским электроподстанциям.\n\n▪️ФСБ "
+    },
+    {
+     "type": "text_link",
+     "text": "задержала",
+     "href": "https://www.ntv.ru/novosti/3021163"
+    },
+    {
+     "type": "plain",
+     "text": " агента Киева, готовившего подрыв российского военнослужащего.\n\n"
+    },
+    {
+     "type": "custom_emoji",
+     "text": "🟩",
+     "document_id": ""
+    },
+    {
+     "type": "plain",
+     "text": " "
+    },
+    {
+     "type": "text_link",
+     "text": "Подписаться на НТВ",
+     "href": "https://t.me/ntvnews"
+    },
+    {
+     "type": "plain",
+     "text": " | "
+    },
+    {
+     "type": "text_link",
+     "text": "МАКС",
+     "href": "https://max.ru/ntv"
+    }
+   ],
+   "reactions": [
+     {
+      "type": "emoji",
+      "count": 36,
+      "emoji": "👍"
+     },
+     {
+      "type": "emoji",
+      "count": 5,
+      "emoji": "🔥"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "❤"
+     },
+     {
+      "type": "emoji",
+      "count": 3,
+      "emoji": "🤔"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "⚡"
+     },
+     {
+      "type": "emoji",
+      "count": 1,
+      "emoji": "🫡"
+     }
+    ]
+  }
+ ]
+}
